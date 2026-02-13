@@ -1,0 +1,99 @@
+=== SUMMARY: SCN1 ===
+Total Runs: 1000
+Average Survivors: 53.93
+Average Tonnage: 1,004,250
+
+--- AVERAGE DEFENSIVE AMMO EXPENDED (Total Fleet) ---
+ATT: 4.5
+ESSM: 0.4
+SM-2: 25.6
+SM-3: 63.8
+SM-6: 75.8
+
+--- AVERAGE AMMO EXPENDED PER DDG ---
+DDG_1_1: ATT=0.2, SM-2=1.4, SM-3=3.7, SM-6=4.5
+DDG_2_1: ATT=0.2, SM-2=1.3, SM-3=3.5, SM-6=4.1
+LCS_2_1: No significant usage
+DDG_4_1: ATT=0.2, SM-2=1.4, SM-3=3.6, SM-6=4.4
+DDG_5_1: ATT=0.2, SM-2=1.4, SM-3=4.0, SM-6=4.5
+DDG_6_1: ATT=0.2, SM-2=1.3, SM-3=3.7, SM-6=4.2
+DDG_7_1: ATT=0.2, SM-2=1.4, SM-3=3.6, SM-6=4.2
+DDG_8_1: ATT=0.2, SM-2=1.4, SM-3=4.0, SM-6=4.5
+DDG_9_1: ATT=0.2, SM-2=1.4, SM-3=3.6, SM-6=4.2
+DDG_10_1: ATT=0.3, SM-2=1.3, SM-3=3.8, SM-6=4.3
+DDG_3_1: ATT=0.3, SM-2=1.4, SM-3=3.8, SM-6=4.5
+LCS_3_1: No significant usage
+LCS_6_1: No significant usage
+LCS_9_1: No significant usage
+LCS_8_1: No significant usage
+LCS_7_1: No significant usage
+LCS_10_1: No significant usage
+LCS_5_1: No significant usage
+LCS_4_1: No significant usage
+LCS_1_1: No significant usage
+DDG_1_2: ATT=0.2, SM-2=1.2, SM-3=2.7, SM-6=3.4
+DDG_2_2: ATT=0.2, SM-2=1.1, SM-3=2.4, SM-6=3.1
+DDG_4_2: ATT=0.2, SM-2=1.2, SM-3=2.5, SM-6=3.2
+DDG_5_2: ATT=0.2, SM-2=1.2, SM-3=2.8, SM-6=3.3
+DDG_6_2: ATT=0.2, SM-2=1.2, SM-3=2.6, SM-6=3.2
+DDG_7_2: ATT=0.2, SM-2=1.2, SM-3=2.5, SM-6=3.2
+DDG_8_2: ATT=0.2, SM-2=1.2, SM-3=2.8, SM-6=3.2
+DDG_9_2: ATT=0.2, SM-2=1.2, SM-3=2.5, SM-6=3.2
+DDG_10_2: ATT=0.2, SM-2=1.2, SM-3=2.7, SM-6=3.3
+DDG_3_2: ATT=0.2, SM-2=1.2, SM-3=2.8, SM-6=3.4
+
+--- TOTAL AMMUNITION EXPENDED (All Runs) ---
+ATT: 4519.0
+ESSM: 402.0
+SM-2: 25563.0
+SM-3: 63765.0
+SM-6: 75775.0
+
+--- LOSS CAUSES (Total Ships Sunk) ---
+DF-26: 11575
+KH-47M2: 11164
+YJ-12: 1834
+YU-4: 1496
+
+--- TARGET DISTRIBUTION (All Ships) ---
+DDG_1: 0
+DDG_2: 0
+LCS_1: 0
+T_0: 0
+T_1: 0
+T_2: 0
+T_3: 0
+T_4: 0
+
+--- ATTACK FREQUENCY PER DAY (By Type) ---
+DAY   | TYPE       | 0 ATTACKS  | 1 ATTACK   | 2 ATTACKS  | 3+ ATTACKS
+----------------------------------------------------------------------
+1     | Missile    | 1.8      % | 6.5      % | 12.9     % | 78.8     %
+1     | Bomber     | 11.8     % | 27.3     % | 27.9     % | 33.0     %
+1     | Submarine  | 44.9     % | 36.0     % | 14.4     % | 4.7      %
+2     | Missile    | 15.7     % | 28.5     % | 27.0     % | 28.8     %
+2     | Bomber     | 14.4     % | 29.2     % | 26.3     % | 30.1     %
+2     | Submarine  | 60.8     % | 30.2     % | 7.4      % | 1.6      %
+3     | Missile    | 6.6      % | 16.5     % | 27.1     % | 49.8     %
+3     | Bomber     | 5.5      % | 18.4     % | 24.0     % | 52.1     %
+3     | Submarine  | 59.2     % | 32.2     % | 7.1      % | 1.5      %
+4     | Missile    | 2.9      % | 8.9      % | 15.9     % | 72.3     %
+4     | Bomber     | 1.2      % | 5.2      % | 11.8     % | 81.8     %
+4     | Submarine  | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+
+--- WEAPON PERFORMANCE (Actual vs Expected) ---
+Note: Expected % includes 0.8 human reliability factor.
+WEAPON          | THREAT          | ATTEMPTS   | OBSERVED %   | EXPECTED %  
+--------------------------------------------------------------------------------
+ATT             | YU-4            | 4519       | 24.6         | 24.0        
+ESSM            | YJ-12           | 402        | 23.4         | 24.0        
+EW              | DF-26           | 18795      | 16.3         | 16.0        
+EW              | KH-47M2         | 10112      | 16.2         | 16.0        
+EW              | YJ-12           | 4847       | 35.4         | 36.0        
+SM-2            | KH-47M2         | 21732      | 12.2         | 12.0        
+SM-2            | YJ-12           | 3831       | 24.0         | 24.0        
+SM-3            | DF-26           | 63765      | 35.7         | 36.0        
+SM-6            | DF-26           | 30279      | 24.3         | 24.0        
+SM-6            | KH-47M2         | 34207      | 24.1         | 24.0        
+SM-6            | YJ-12           | 11289      | 47.6         | 48.0        
+Sensor          | Submarine_Suppression | 10451      | 100.0        | 0.0         

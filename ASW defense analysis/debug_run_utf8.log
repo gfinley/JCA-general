@@ -1,0 +1,755 @@
+﻿python : 2026-02-08 
+15:59:52,268 - INFO - 
+Analyzing Convoy_CSV...
+At line:1 char:1
++ python 
+logistics_exposure_runner.py 
+> debug_run.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo            
+  : NotSpecified:     
+(2026-02-08 15:5...g     
+Convoy_CSV...:Strin    g) [], 
+RemoteExcepti    on
+    + FullyQualifiedErro    
+rId : NativeCommandE    rror
+ 
+2026-02-08 15:59:52,281 - 
+INFO - Processing Day 1 (1440 
+points)...
+2026-02-08 15:59:52,285 - 
+INFO - DEBUG: Posing 0: Lat 
+13.5032, Lon 144.2846 -> 
+Center 87736b250ffffff -> New 
+Hexes 735
+2026-02-08 15:59:52,320 - 
+INFO - DEBUG: Posing 50: Lat 
+13.4756, Lon 144.0781 -> 
+Center 87736b38bffffff -> New 
+Hexes 730
+2026-02-08 15:59:52,354 - 
+INFO - DEBUG: Posing 100: Lat 
+13.4478, Lon 143.8716 -> 
+Center 87736b0caffffff -> New 
+Hexes 728
+2026-02-08 15:59:52,391 - 
+INFO - DEBUG: Posing 150: Lat 
+13.4199, Lon 143.6651 -> 
+Center 87736b09cffffff -> New 
+Hexes 724
+2026-02-08 15:59:52,426 - 
+INFO - DEBUG: Posing 200: Lat 
+13.3918, Lon 143.4587 -> 
+Center 87736b550ffffff -> New 
+Hexes 727
+2026-02-08 15:59:52,461 - 
+INFO - DEBUG: Posing 250: Lat 
+13.3635, Lon 143.2522 -> 
+Center 87736b516ffffff -> New 
+Hexes 724
+2026-02-08 15:59:52,497 - 
+INFO - DEBUG: Posing 300: Lat 
+13.3350, Lon 143.0458 -> 
+Center 87736a20affffff -> New 
+Hexes 722
+2026-02-08 15:59:52,530 - 
+INFO - DEBUG: Posing 350: Lat 
+13.3064, Lon 142.8395 -> 
+Center 87736a39dffffff -> New 
+Hexes 723
+2026-02-08 15:59:52,565 - 
+INFO - DEBUG: Posing 400: Lat 
+13.2776, Lon 142.6331 -> 
+Center 87736a0d1ffffff -> New 
+Hexes 722
+2026-02-08 15:59:52,601 - 
+INFO - DEBUG: Posing 450: Lat 
+13.2486, Lon 142.4268 -> 
+Center 87736a096ffffff -> New 
+Hexes 721
+2026-02-08 15:59:52,629 - 
+INFO - DEBUG: Posing 500: Lat 
+13.2195, Lon 142.2205 -> 
+Center 87736a50bffffff -> New 
+Hexes 722
+2026-02-08 15:59:52,631 - 
+INFO - Day 1 (DEBUG PARTIAL): 
+3544 hexes -> 5332.99 nm2
+2026-02-08 15:59:52,631 - 
+INFO - Processing Day 2 (1440 
+points)...
+2026-02-08 15:59:52,634 - 
+INFO - DEBUG: Posing 0: Lat 
+12.6406, Lon 138.3466 -> 
+Center 87737020bffffff -> New 
+Hexes 715
+2026-02-08 15:59:52,664 - 
+INFO - DEBUG: Posing 50: Lat 
+12.6081, Lon 138.1408 -> 
+Center 87737038affffff -> New 
+Hexes 716
+2026-02-08 15:59:52,701 - 
+INFO - DEBUG: Posing 100: Lat 
+12.5756, Lon 137.9350 -> 
+Center 8773700dcffffff -> New 
+Hexes 713
+2026-02-08 15:59:52,731 - 
+INFO - DEBUG: Posing 150: Lat 
+12.5428, Lon 137.7292 -> 
+Center 877370091ffffff -> New 
+Hexes 713
+2026-02-08 15:59:52,767 - 
+INFO - DEBUG: Posing 200: Lat 
+12.5099, Lon 137.5235 -> 
+Center 877370556ffffff -> New 
+Hexes 712
+2026-02-08 15:59:52,803 - 
+INFO - DEBUG: Posing 250: Lat 
+12.4769, Lon 137.3178 -> 
+Center 87737624bffffff -> New 
+Hexes 713
+2026-02-08 15:59:52,839 - 
+INFO - DEBUG: Posing 300: Lat 
+12.4436, Lon 137.1121 -> 
+Center 87737621dffffff -> New 
+Hexes 716
+2026-02-08 15:59:52,869 - 
+INFO - DEBUG: Posing 350: Lat 
+12.4103, Lon 136.9064 -> 
+Center 87737639cffffff -> New 
+Hexes 716
+2026-02-08 15:59:52,902 - 
+INFO - DEBUG: Posing 400: Lat 
+12.3767, Lon 136.7008 -> 
+Center 8773760d0ffffff -> New 
+Hexes 716
+2026-02-08 15:59:52,938 - 
+INFO - DEBUG: Posing 450: Lat 
+12.3430, Lon 136.4952 -> 
+Center 87737654bffffff -> New 
+Hexes 712
+2026-02-08 15:59:52,969 - 
+INFO - DEBUG: Posing 500: Lat 
+12.3092, Lon 136.2896 -> 
+Center 87737650affffff -> New 
+Hexes 712
+2026-02-08 15:59:52,969 - 
+INFO - Day 2 (DEBUG PARTIAL): 
+3514 hexes -> 5287.85 nm2
+2026-02-08 15:59:52,969 - 
+INFO - Processing Day 3 (1440 
+points)...
+2026-02-08 15:59:52,973 - 
+INFO - DEBUG: Posing 0: Lat 
+11.6436, Lon 132.4296 -> 
+Center 87730420affffff -> New 
+Hexes 721
+2026-02-08 15:59:53,008 - 
+INFO - DEBUG: Posing 50: Lat 
+11.6067, Lon 132.2245 -> 
+Center 87730439cffffff -> New 
+Hexes 721
+2026-02-08 15:59:53,036 - 
+INFO - DEBUG: Posing 100: Lat 
+11.5697, Lon 132.0195 -> 
+Center 8773040d1ffffff -> New 
+Hexes 718
+2026-02-08 15:59:53,069 - 
+INFO - DEBUG: Posing 150: Lat 
+11.5325, Lon 131.8145 -> 
+Center 877304096ffffff -> New 
+Hexes 720
+2026-02-08 15:59:53,100 - 
+INFO - DEBUG: Posing 200: Lat 
+11.4951, Lon 131.6095 -> 
+Center 87730450bffffff -> New 
+Hexes 720
+2026-02-08 15:59:53,143 - 
+INFO - DEBUG: Posing 250: Lat 
+11.4576, Lon 131.4046 -> 
+Center 87733125dffffff -> New 
+Hexes 719
+2026-02-08 15:59:53,181 - 
+INFO - DEBUG: Posing 300: Lat 
+11.4199, Lon 131.1997 -> 
+Center 877331211ffffff -> New 
+Hexes 721
+2026-02-08 15:59:53,210 - 
+INFO - DEBUG: Posing 350: Lat 
+11.3821, Lon 130.9948 -> 
+Center 877331390ffffff -> New 
+Hexes 722
+2026-02-08 15:59:53,243 - 
+INFO - DEBUG: Posing 400: Lat 
+11.3442, Lon 130.7899 -> 
+Center 87733108bffffff -> New 
+Hexes 722
+2026-02-08 15:59:53,277 - 
+INFO - DEBUG: Posing 450: Lat 
+11.3061, Lon 130.5851 -> 
+Center 87733155dffffff -> New 
+Hexes 722
+2026-02-08 15:59:53,308 - 
+INFO - DEBUG: Posing 500: Lat 
+11.2679, Lon 130.3803 -> 
+Center 87733151cffffff -> New 
+Hexes 726
+2026-02-08 15:59:53,308 - 
+INFO - Day 3 (DEBUG PARTIAL): 
+3554 hexes -> 5348.04 nm2
+2026-02-08 15:59:53,308 - 
+INFO - Processing Day 4 (1440 
+points)...
+2026-02-08 15:59:53,312 - 
+INFO - DEBUG: Posing 0: Lat 
+10.5224, Lon 126.5349 -> 
+Center 87686a38bffffff -> New 
+Hexes 749
+2026-02-08 15:59:53,344 - 
+INFO - DEBUG: Posing 50: Lat 
+10.4814, Lon 126.3306 -> 
+Center 87686a0ddffffff -> New 
+Hexes 747
+2026-02-08 15:59:53,379 - 
+INFO - DEBUG: Posing 100: Lat 
+10.4402, Lon 126.1264 -> 
+Center 87686a09cffffff -> New 
+Hexes 749
+2026-02-08 15:59:53,413 - 
+INFO - DEBUG: Posing 150: Lat 
+10.3989, Lon 125.9222 -> 
+Center 87686a550ffffff -> New 
+Hexes 753
+2026-02-08 15:59:53,450 - 
+INFO - DEBUG: Posing 200: Lat 
+10.3894, Lon 125.7289 -> 
+Center 876845249ffffff -> New 
+Hexes 757
+2026-02-08 15:59:53,464 - 
+INFO - DEBUG: Posing 250: Lat 
+10.4185, Lon 125.7153 -> 
+Center 87686a536ffffff -> New 
+Hexes 753
+2026-02-08 15:59:53,472 - 
+INFO - DEBUG: Posing 300: Lat 
+10.4402, Lon 125.7170 -> 
+Center 876845269ffffff -> New 
+Hexes 758
+2026-02-08 15:59:53,476 - 
+INFO - DEBUG: Posing 350: Lat 
+10.4190, Lon 125.7355 -> 
+Center 87686a536ffffff -> New 
+Hexes 753
+2026-02-08 15:59:53,484 - 
+INFO - DEBUG: Posing 400: Lat 
+10.4056, Lon 125.6898 -> 
+Center 87684524cffffff -> New 
+Hexes 746
+2026-02-08 15:59:53,500 - 
+INFO - DEBUG: Posing 450: Lat 
+10.4673, Lon 125.7037 -> 
+Center 87686ac9effffff -> New 
+Hexes 754
+2026-02-08 15:59:53,525 - 
+INFO - DEBUG: Posing 500: Lat 
+10.5195, Lon 125.6370 -> 
+Center 87686acb2ffffff -> New 
+Hexes 754
+2026-02-08 15:59:53,525 - 
+INFO - Day 4 (DEBUG PARTIAL): 
+2144 hexes -> 3226.28 nm2
+2026-02-08 15:59:53,525 - 
+INFO - Analyzing 
+50_Ships_CSV...
+2026-02-08 15:59:54,189 - 
+INFO - Processing Day 1 
+(72000 points)...
+2026-02-08 15:59:54,194 - 
+INFO - DEBUG: Posing 0: Lat 
+13.5288, Lon 144.3180 -> 
+Center 87736b242ffffff -> New 
+Hexes 734
+2026-02-08 15:59:54,224 - 
+INFO - DEBUG: Posing 50: Lat 
+13.5334, Lon 144.1515 -> 
+Center 87736b200ffffff -> New 
+Hexes 731
+2026-02-08 15:59:54,262 - 
+INFO - DEBUG: Posing 100: Lat 
+13.5374, Lon 143.9849 -> 
+Center 87736b3a3ffffff -> New 
+Hexes 724
+2026-02-08 15:59:54,287 - 
+INFO - DEBUG: Posing 150: Lat 
+13.5290, Lon 143.8184 -> 
+Center 87736b0e3ffffff -> New 
+Hexes 731
+2026-02-08 15:59:54,327 - 
+INFO - DEBUG: Posing 200: Lat 
+13.5175, Lon 143.6521 -> 
+Center 87736b0a1ffffff -> New 
+Hexes 730
+2026-02-08 15:59:54,350 - 
+INFO - DEBUG: Posing 250: Lat 
+13.5042, Lon 143.4860 -> 
+Center 87736b561ffffff -> New 
+Hexes 725
+2026-02-08 15:59:54,397 - 
+INFO - DEBUG: Posing 300: Lat 
+13.4909, Lon 143.3199 -> 
+Center 87736b525ffffff -> New 
+Hexes 728
+2026-02-08 15:59:54,425 - 
+INFO - DEBUG: Posing 350: Lat 
+13.4775, Lon 143.1537 -> 
+Center 87736a265ffffff -> New 
+Hexes 726
+2026-02-08 15:59:54,459 - 
+INFO - DEBUG: Posing 400: Lat 
+13.4611, Lon 142.9879 -> 
+Center 87736a356ffffff -> New 
+Hexes 724
+2026-02-08 15:59:54,489 - 
+INFO - DEBUG: Posing 450: Lat 
+13.4467, Lon 142.8218 -> 
+Center 87736a316ffffff -> New 
+Hexes 725
+2026-02-08 15:59:54,515 - 
+INFO - DEBUG: Posing 500: Lat 
+13.4297, Lon 142.6560 -> 
+Center 87736a056ffffff -> New 
+Hexes 722
+2026-02-08 15:59:54,515 - 
+INFO - Day 1 (DEBUG PARTIAL): 
+2985 hexes -> 4491.81 nm2
+2026-02-08 15:59:54,515 - 
+INFO - Processing Day 2 
+(72000 points)...
+2026-02-08 15:59:54,518 - 
+INFO - DEBUG: Posing 0: Lat 
+13.1781, Lon 139.5332 -> 
+Center 877344db1ffffff -> New 
+Hexes 716
+2026-02-08 15:59:54,542 - 
+INFO - DEBUG: Posing 50: Lat 
+13.1578, Lon 139.3677 -> 
+Center 877371af1ffffff -> New 
+Hexes 714
+2026-02-08 15:59:54,589 - 
+INFO - DEBUG: Posing 100: Lat 
+13.1370, Lon 139.2023 -> 
+Center 877371aa2ffffff -> New 
+Hexes 717
+2026-02-08 15:59:54,626 - 
+INFO - DEBUG: Posing 150: Lat 
+13.1171, Lon 139.0369 -> 
+Center 877371162ffffff -> New 
+Hexes 717
+2026-02-08 15:59:54,650 - 
+INFO - DEBUG: Posing 200: Lat 
+13.0986, Lon 138.8712 -> 
+Center 877371122ffffff -> New 
+Hexes 715
+2026-02-08 15:59:54,686 - 
+INFO - DEBUG: Posing 250: Lat 
+13.0800, Lon 138.7056 -> 
+Center 877371c60ffffff -> New 
+Hexes 717
+2026-02-08 15:59:54,739 - 
+INFO - DEBUG: Posing 300: Lat 
+13.0597, Lon 138.5401 -> 
+Center 877371c20ffffff -> New 
+Hexes 714
+2026-02-08 15:59:54,767 - 
+INFO - DEBUG: Posing 350: Lat 
+13.0458, Lon 138.3741 -> 
+Center 877371da1ffffff -> New 
+Hexes 715
+2026-02-08 15:59:54,813 - 
+INFO - DEBUG: Posing 400: Lat 
+13.0301, Lon 138.2082 -> 
+Center 877370ae5ffffff -> New 
+Hexes 716
+2026-02-08 15:59:54,844 - 
+INFO - DEBUG: Posing 450: Lat 
+13.0161, Lon 138.0422 -> 
+Center 877370a16ffffff -> New 
+Hexes 715
+2026-02-08 15:59:54,889 - 
+INFO - DEBUG: Posing 500: Lat 
+13.0018, Lon 137.8761 -> 
+Center 877370b96ffffff -> New 
+Hexes 716
+2026-02-08 15:59:54,889 - 
+INFO - Day 2 (DEBUG PARTIAL): 
+2926 hexes -> 4403.03 nm2
+2026-02-08 15:59:54,889 - 
+INFO - Processing Day 3 
+(72000 points)...
+2026-02-08 15:59:54,892 - 
+INFO - DEBUG: Posing 0: Lat 
+12.5540, Lon 134.7782 -> 
+Center 87732aa6bffffff -> New 
+Hexes 717
+2026-02-08 15:59:54,919 - 
+INFO - DEBUG: Posing 50: Lat 
+12.5294, Lon 134.6135 -> 
+Center 87732aa2bffffff -> New 
+Hexes 718
+2026-02-08 15:59:54,946 - 
+INFO - DEBUG: Posing 100: Lat 
+12.5050, Lon 134.4487 -> 
+Center 87732ababffffff -> New 
+Hexes 715
+2026-02-08 15:59:55,009 - 
+INFO - DEBUG: Posing 150: Lat 
+12.4807, Lon 134.2840 -> 
+Center 87732a8e9ffffff -> New 
+Hexes 717
+2026-02-08 15:59:55,060 - 
+INFO - DEBUG: Posing 200: Lat 
+12.4565, Lon 134.1192 -> 
+Center 87732a8a9ffffff -> New 
+Hexes 717
+2026-02-08 15:59:55,092 - 
+INFO - DEBUG: Posing 250: Lat 
+12.4292, Lon 133.9549 -> 
+Center 87732ad69ffffff -> New 
+Hexes 717
+2026-02-08 15:59:55,137 - 
+INFO - DEBUG: Posing 300: Lat 
+12.4013, Lon 133.7908 -> 
+Center 87732ad29ffffff -> New 
+Hexes 717
+2026-02-08 15:59:55,172 - 
+INFO - DEBUG: Posing 350: Lat 
+12.3734, Lon 133.6266 -> 
+Center 877305a69ffffff -> New 
+Hexes 720
+2026-02-08 15:59:55,205 - 
+INFO - DEBUG: Posing 400: Lat 
+12.3461, Lon 133.4624 -> 
+Center 877305a29ffffff -> New 
+Hexes 718
+2026-02-08 15:59:55,229 - 
+INFO - DEBUG: Posing 450: Lat 
+12.3190, Lon 133.2981 -> 
+Center 877305a34ffffff -> New 
+Hexes 718
+2026-02-08 15:59:55,256 - 
+INFO - DEBUG: Posing 500: Lat 
+12.2925, Lon 133.1337 -> 
+Center 877305bb4ffffff -> New 
+Hexes 720
+2026-02-08 15:59:55,256 - 
+INFO - Day 3 (DEBUG PARTIAL): 
+2939 hexes -> 4422.59 nm2
+2026-02-08 15:59:55,256 - 
+INFO - Processing Day 4 
+(72000 points)...
+2026-02-08 15:59:55,260 - 
+INFO - DEBUG: Posing 0: Lat 
+11.9072, Lon 130.0168 -> 
+Center 877335798ffffff -> New 
+Hexes 730
+2026-02-08 15:59:55,300 - 
+INFO - DEBUG: Posing 50: Lat 
+11.8847, Lon 129.8461 -> 
+Center 8773354dcffffff -> New 
+Hexes 729
+2026-02-08 15:59:55,332 - 
+INFO - DEBUG: Posing 100: Lat 
+11.8709, Lon 129.6758 -> 
+Center 87733549cffffff -> New 
+Hexes 728
+2026-02-08 15:59:55,365 - 
+INFO - DEBUG: Posing 150: Lat 
+11.8537, Lon 129.5037 -> 
+Center 877330942ffffff -> New 
+Hexes 732
+2026-02-08 15:59:55,405 - 
+INFO - DEBUG: Posing 200: Lat 
+11.8448, Lon 129.3329 -> 
+Center 877330904ffffff -> New 
+Hexes 732
+2026-02-08 15:59:55,438 - 
+INFO - DEBUG: Posing 250: Lat 
+11.8431, Lon 129.1629 -> 
+Center 877334663ffffff -> New 
+Hexes 735
+2026-02-08 15:59:55,472 - 
+INFO - DEBUG: Posing 300: Lat 
+11.8394, Lon 128.9901 -> 
+Center 877334620ffffff -> New 
+Hexes 734
+2026-02-08 15:59:55,506 - 
+INFO - DEBUG: Posing 350: Lat 
+11.8333, Lon 128.8096 -> 
+Center 87733444bffffff -> New 
+Hexes 734
+2026-02-08 15:59:55,544 - 
+INFO - DEBUG: Posing 400: Lat 
+11.8381, Lon 128.6244 -> 
+Center 87733440cffffff -> New 
+Hexes 738
+2026-02-08 15:59:55,581 - 
+INFO - DEBUG: Posing 450: Lat 
+11.8323, Lon 128.4348 -> 
+Center 8773345aaffffff -> New 
+Hexes 736
+2026-02-08 15:59:55,619 - 
+INFO - DEBUG: Posing 500: Lat 
+11.8116, Lon 128.2387 -> 
+Center 8768692e3ffffff -> New 
+Hexes 739
+2026-02-08 15:59:55,619 - 
+INFO - Day 4 (DEBUG PARTIAL): 
+3164 hexes -> 4761.17 nm2
+2026-02-08 15:59:55,646 - 
+INFO - Analyzing 
+150_Ships_CSV...
+2026-02-08 15:59:57,727 - 
+INFO - Processing Day 1 
+(216000 points)...
+2026-02-08 15:59:57,730 - 
+INFO - DEBUG: Posing 0: Lat 
+13.4874, Lon 144.3246 -> 
+Center 87736b25effffff -> New 
+Hexes 734
+2026-02-08 15:59:57,764 - 
+INFO - DEBUG: Posing 50: Lat 
+13.4323, Lon 144.1673 -> 
+Center 87736b2a9ffffff -> New 
+Hexes 727
+2026-02-08 15:59:57,790 - 
+INFO - DEBUG: Posing 100: Lat 
+13.3787, Lon 144.0095 -> 
+Center 87736b2b6ffffff -> New 
+Hexes 731
+2026-02-08 15:59:57,821 - 
+INFO - DEBUG: Posing 150: Lat 
+13.3347, Lon 143.8488 -> 
+Center 87736b70dffffff -> New 
+Hexes 729
+2026-02-08 15:59:57,850 - 
+INFO - DEBUG: Posing 200: Lat 
+13.2951, Lon 143.6869 -> 
+Center 87736b449ffffff -> New 
+Hexes 729
+2026-02-08 15:59:57,886 - 
+INFO - DEBUG: Posing 250: Lat 
+13.2587, Lon 143.5242 -> 
+Center 87736b456ffffff -> New 
+Hexes 726
+2026-02-08 15:59:57,915 - 
+INFO - DEBUG: Posing 300: Lat 
+13.2248, Lon 143.3610 -> 
+Center 87736b416ffffff -> New 
+Hexes 726
+2026-02-08 15:59:57,952 - 
+INFO - DEBUG: Posing 350: Lat 
+13.1916, Lon 143.1977 -> 
+Center 87734c965ffffff -> New 
+Hexes 725
+2026-02-08 15:59:57,982 - 
+INFO - DEBUG: Posing 400: Lat 
+13.1585, Lon 143.0343 -> 
+Center 87734c921ffffff -> New 
+Hexes 721
+2026-02-08 15:59:58,020 - 
+INFO - DEBUG: Posing 450: Lat 
+13.1302, Lon 142.8701 -> 
+Center 87736a661ffffff -> New 
+Hexes 720
+2026-02-08 15:59:58,045 - 
+INFO - DEBUG: Posing 500: Lat 
+13.0983, Lon 142.7065 -> 
+Center 87736a621ffffff -> New 
+Hexes 723
+2026-02-08 15:59:58,045 - 
+INFO - Day 1 (DEBUG PARTIAL): 
+2980 hexes -> 4484.29 nm2
+2026-02-08 15:59:58,045 - 
+INFO - Processing Day 2 
+(216000 points)...
+2026-02-08 15:59:58,048 - 
+INFO - DEBUG: Posing 0: Lat 
+12.4654, Lon 139.6376 -> 
+Center 87734682affffff -> New 
+Hexes 713
+2026-02-08 15:59:58,078 - 
+INFO - DEBUG: Posing 50: Lat 
+12.4309, Lon 139.4745 -> 
+Center 87734698cffffff -> New 
+Hexes 715
+2026-02-08 15:59:58,106 - 
+INFO - DEBUG: Posing 100: Lat 
+12.3968, Lon 139.3113 -> 
+Center 8773716ccffffff -> New 
+Hexes 716
+2026-02-08 15:59:58,130 - 
+INFO - DEBUG: Posing 150: Lat 
+12.3634, Lon 139.1480 -> 
+Center 87737168cffffff -> New 
+Hexes 709
+2026-02-08 15:59:58,166 - 
+INFO - DEBUG: Posing 200: Lat 
+12.3288, Lon 138.9850 -> 
+Center 877373b48ffffff -> New 
+Hexes 711
+2026-02-08 15:59:58,192 - 
+INFO - DEBUG: Posing 250: Lat 
+12.2936, Lon 138.8221 -> 
+Center 877373b08ffffff -> New 
+Hexes 712
+2026-02-08 15:59:58,227 - 
+INFO - DEBUG: Posing 300: Lat 
+12.2584, Lon 138.6591 -> 
+Center 87737384bffffff -> New 
+Hexes 709
+2026-02-08 15:59:58,252 - 
+INFO - DEBUG: Posing 350: Lat 
+12.2233, Lon 138.4962 -> 
+Center 87737380bffffff -> New 
+Hexes 709
+2026-02-08 15:59:58,288 - 
+INFO - DEBUG: Posing 400: Lat 
+12.1886, Lon 138.3332 -> 
+Center 8773738a5ffffff -> New 
+Hexes 712
+2026-02-08 15:59:58,313 - 
+INFO - DEBUG: Posing 450: Lat 
+12.1551, Lon 138.1699 -> 
+Center 877373d65ffffff -> New 
+Hexes 710
+2026-02-08 15:59:58,339 - 
+INFO - DEBUG: Posing 500: Lat 
+12.1205, Lon 138.0069 -> 
+Center 877373d25ffffff -> New 
+Hexes 713
+2026-02-08 15:59:58,339 - 
+INFO - Day 2 (DEBUG PARTIAL): 
+2923 hexes -> 4398.51 nm2
+2026-02-08 15:59:58,339 - 
+INFO - Processing Day 3 
+(216000 points)...
+2026-02-08 15:59:58,343 - 
+INFO - DEBUG: Posing 0: Lat 
+11.4470, Lon 134.9467 -> 
+Center 87730c12effffff -> New 
+Hexes 712
+2026-02-08 15:59:58,367 - 
+INFO - DEBUG: Posing 50: Lat 
+11.4122, Lon 134.7837 -> 
+Center 87730cc6effffff -> New 
+Hexes 714
+2026-02-08 15:59:58,387 - 
+INFO - DEBUG: Posing 100: Lat 
+11.3782, Lon 134.6205 -> 
+Center 87730cc28ffffff -> New 
+Hexes 711
+2026-02-08 15:59:58,428 - 
+INFO - DEBUG: Posing 150: Lat 
+11.3436, Lon 134.4575 -> 
+Center 87730cdaaffffff -> New 
+Hexes 712
+2026-02-08 15:59:58,454 - 
+INFO - DEBUG: Posing 200: Lat 
+11.3088, Lon 134.2945 -> 
+Center 877301aeaffffff -> New 
+Hexes 711
+2026-02-08 15:59:58,479 - 
+INFO - DEBUG: Posing 250: Lat 
+11.2743, Lon 134.1314 -> 
+Center 877301aaaffffff -> New 
+Hexes 712
+2026-02-08 15:59:58,512 - 
+INFO - DEBUG: Posing 300: Lat 
+11.2401, Lon 133.9683 -> 
+Center 87730114cffffff -> New 
+Hexes 711
+2026-02-08 15:59:58,546 - 
+INFO - DEBUG: Posing 350: Lat 
+11.2054, Lon 133.8052 -> 
+Center 87730110cffffff -> New 
+Hexes 710
+2026-02-08 15:59:58,569 - 
+INFO - DEBUG: Posing 400: Lat 
+11.1702, Lon 133.6423 -> 
+Center 877301c4cffffff -> New 
+Hexes 714
+2026-02-08 15:59:58,600 - 
+INFO - DEBUG: Posing 450: Lat 
+11.1336, Lon 133.4797 -> 
+Center 877301c08ffffff -> New 
+Hexes 712
+2026-02-08 15:59:58,629 - 
+INFO - DEBUG: Posing 500: Lat 
+11.0957, Lon 133.3174 -> 
+Center 877301d88ffffff -> New 
+Hexes 715
+2026-02-08 15:59:58,629 - 
+INFO - Day 3 (DEBUG PARTIAL): 
+2933 hexes -> 4413.56 nm2
+2026-02-08 15:59:58,629 - 
+INFO - Processing Day 4 
+(216000 points)...
+2026-02-08 15:59:58,633 - 
+INFO - DEBUG: Posing 0: Lat 
+10.3823, Lon 130.2666 -> 
+Center 87733318bffffff -> New 
+Hexes 720
+2026-02-08 15:59:58,657 - 
+INFO - DEBUG: Posing 50: Lat 
+10.3454, Lon 130.1041 -> 
+Center 877333ccbffffff -> New 
+Hexes 722
+2026-02-08 15:59:58,682 - 
+INFO - DEBUG: Posing 100: Lat 
+10.3087, Lon 129.9415 -> 
+Center 877333c8bffffff -> New 
+Hexes 721
+2026-02-08 15:59:58,725 - 
+INFO - DEBUG: Posing 150: Lat 
+10.2718, Lon 129.7789 -> 
+Center 877332264ffffff -> New 
+Hexes 725
+2026-02-08 15:59:58,752 - 
+INFO - DEBUG: Posing 200: Lat 
+10.2342, Lon 129.6166 -> 
+Center 877332224ffffff -> New 
+Hexes 726
+2026-02-08 15:59:58,777 - 
+INFO - DEBUG: Posing 250: Lat 
+10.1966, Lon 129.4542 -> 
+Center 8773323a4ffffff -> New 
+Hexes 724
+2026-02-08 15:59:58,816 - 
+INFO - DEBUG: Posing 300: Lat 
+10.1588, Lon 129.2918 -> 
+Center 8773320e0ffffff -> New 
+Hexes 724
+2026-02-08 15:59:58,844 - 
+INFO - DEBUG: Posing 350: Lat 
+10.1210, Lon 129.1295 -> 
+Center 8773320a0ffffff -> New 
+Hexes 728
+2026-02-08 15:59:58,868 - 
+INFO - DEBUG: Posing 400: Lat 
+10.0833, Lon 128.9671 -> 
+Center 877332560ffffff -> New 
+Hexes 726
+2026-02-08 15:59:58,908 - 
+INFO - DEBUG: Posing 450: Lat 
+10.0457, Lon 128.8047 -> 
+Center 877332520ffffff -> New 
+Hexes 726
+2026-02-08 15:59:58,931 - 
+INFO - DEBUG: Posing 500: Lat 
+10.0082, Lon 128.6423 -> 
+Center 87684d263ffffff -> New 
+Hexes 731
+2026-02-08 15:59:58,931 - 
+INFO - Day 4 (DEBUG PARTIAL): 
+2976 hexes -> 4478.27 nm2

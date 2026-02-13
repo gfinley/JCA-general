@@ -1,0 +1,36 @@
+digraph Engagement {
+    rankdir=LR;
+    node [shape=box, style=filled, fontname="Arial"];
+    # Threats
+    "DF-26_W1_0_0" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    "DF-26_W1_0_1" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    "DF-26_W1_0_2" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    "DF-26_W1_0_3" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    "DF-26_W1_0_4" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    "DF-26_W1_0_5" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    "DF-26_W1_0_6" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    "DF-26_W1_0_7" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    "DF-26_W1_0_8" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    "DF-26_W1_0_9" [label="DF-26", fillcolor="#ffcccc", color="red"];
+    # Ships
+    "DDG_01" [label="DDG_01", fillcolor="#ccccff", color="blue"];
+    "DDG_02" [label="DDG_02", fillcolor="#ccccff", color="blue"];
+    # Engagements
+    "DDG_01" -> "DF-26_W1_0_0" [label="SM-3", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_1" [label="SM-3", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_2" [label="SM-3 (Miss)", style="dashed", color="blue"];
+    "DDG_02" -> "DF-26_W1_0_2" [label="SM-3 (Miss)", style="dashed", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_2" [label="SM-6", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_3" [label="SM-3", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_4" [label="SM-3", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_5" [label="SM-3 (Miss)", style="dashed", color="blue"];
+    "DDG_02" -> "DF-26_W1_0_5" [label="SM-3 (Miss)", style="dashed", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_5" [label="SM-6 (Miss)", style="dashed", color="blue"];
+    "DDG_02" -> "DF-26_W1_0_5" [label="SM-6", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_6" [label="SM-3", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_7" [label="SM-3 (Miss)", style="dashed", color="blue"];
+    "DDG_02" -> "DF-26_W1_0_7" [label="SM-3", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_8" [label="SM-3 (Miss)", style="dashed", color="blue"];
+    "DDG_02" -> "DF-26_W1_0_8" [label="SM-3", color="blue"];
+    "DDG_01" -> "DF-26_W1_0_9" [label="SM-3", color="blue"];
+}

@@ -1,0 +1,104 @@
+=== SUMMARY: SCN3 ===
+Total Runs: 1000
+Average Survivors: 56.53
+Average Tonnage: 1,050,270
+
+--- AVERAGE DEFENSIVE AMMO EXPENDED (Total Fleet) ---
+ATT: 4.5
+ESSM: 0.3
+GHVP: 278.4
+SM-2: 26.1
+SM-3: 91.7
+SM-6: 128.9
+
+--- AVERAGE AMMO EXPENDED PER DDG ---
+DDG_1_1: ATT=0.3, GHVP=12.3, SM-2=2.4, SM-3=5.2, SM-6=7.4
+LCS_1_1: GHVP=7.6
+DDG_2_1: ATT=0.2, GHVP=11.5, SM-2=2.2, SM-3=5.3, SM-6=7.3
+LCS_2_1: GHVP=6.9
+DDG_3_1: ATT=0.2, GHVP=11.6, SM-2=2.3, SM-3=5.3, SM-6=7.2
+LCS_3_1: GHVP=7.0
+DDG_4_1: ATT=0.2, GHVP=12.0, SM-2=2.4, SM-3=5.3, SM-6=7.5
+LCS_4_1: GHVP=7.1
+DDG_5_1: ATT=0.2, GHVP=12.1, SM-2=2.4, SM-3=5.3, SM-6=7.5
+LCS_5_1: GHVP=7.2
+DDG_7_1: ATT=0.2, GHVP=11.8, SM-2=2.4, SM-3=5.0, SM-6=7.3
+LCS_7_1: GHVP=6.9
+DDG_8_1: ATT=0.2, GHVP=11.5, SM-2=2.3, SM-3=5.2, SM-6=7.2
+LCS_8_1: GHVP=6.8
+DDG_9_1: ATT=0.3, GHVP=11.8, SM-2=2.3, SM-3=5.3, SM-6=7.3
+LCS_9_1: GHVP=7.1
+DDG_10_1: ATT=0.3, GHVP=12.2, SM-2=2.4, SM-3=5.4, SM-6=7.6
+LCS_10_1: GHVP=7.3
+DDG_6_1: ATT=0.3, GHVP=12.4, SM-2=2.5, SM-3=5.2, SM-6=7.6
+LCS_6_1: GHVP=7.4
+DDG_1_2: ATT=0.2, GHVP=9.4, SM-2=0.3, SM-3=4.0, SM-6=5.8
+DDG_2_2: ATT=0.2, GHVP=8.8, SM-2=0.3, SM-3=4.0, SM-6=5.5
+DDG_3_2: ATT=0.2, GHVP=8.8, SM-2=0.3, SM-3=3.9, SM-6=5.6
+DDG_4_2: ATT=0.2, GHVP=8.6, SM-2=0.2, SM-3=4.0, SM-6=5.4
+DDG_5_2: ATT=0.2, GHVP=8.8, SM-2=0.3, SM-3=3.9, SM-6=5.5
+DDG_7_2: ATT=0.2, GHVP=8.6, SM-2=0.2, SM-3=3.8, SM-6=5.3
+DDG_8_2: ATT=0.2, GHVP=8.3, SM-2=0.2, SM-3=3.9, SM-6=5.2
+DDG_9_2: ATT=0.2, GHVP=8.7, SM-2=0.2, SM-3=4.0, SM-6=5.4
+DDG_10_2: ATT=0.2, GHVP=8.9, SM-2=0.2, SM-3=4.0, SM-6=5.5
+DDG_6_2: ATT=0.2, GHVP=9.1, SM-2=0.3, SM-3=3.8, SM-6=5.7
+
+--- TOTAL AMMUNITION EXPENDED (All Runs) ---
+ATT: 4535.0
+ESSM: 327.0
+GHVP: 278421.0
+SM-2: 26096.0
+SM-3: 91694.0
+SM-6: 128919.0
+
+--- LOSS CAUSES (Total Ships Sunk) ---
+KH-47M2: 10380
+DF-26: 10034
+YU-4: 1530
+YJ-12: 1522
+
+--- TARGET DISTRIBUTION (All Ships) ---
+DDG_1: 0
+DDG_2: 0
+LCS_1: 0
+T_0: 0
+T_1: 0
+T_2: 0
+T_3: 0
+T_4: 0
+
+--- ATTACK FREQUENCY PER DAY (By Type) ---
+DAY   | TYPE       | 0 ATTACKS  | 1 ATTACK   | 2 ATTACKS  | 3+ ATTACKS
+----------------------------------------------------------------------
+1     | Missile    | 0.7      % | 6.9      % | 14.8     % | 77.6     %
+1     | Bomber     | 12.4     % | 27.6     % | 30.1     % | 29.9     %
+1     | Submarine  | 38.9     % | 40.0     % | 16.4     % | 4.7      %
+2     | Missile    | 15.0     % | 29.6     % | 26.9     % | 28.5     %
+2     | Bomber     | 18.5     % | 29.0     % | 26.4     % | 26.1     %
+2     | Submarine  | 63.8     % | 27.2     % | 7.6      % | 1.4      %
+3     | Missile    | 5.1      % | 15.0     % | 24.9     % | 55.0     %
+3     | Bomber     | 5.8      % | 17.4     % | 23.4     % | 53.4     %
+3     | Submarine  | 60.8     % | 30.4     % | 7.8      % | 1.0      %
+4     | Missile    | 1.8      % | 8.2      % | 14.7     % | 75.3     %
+4     | Bomber     | 1.1      % | 5.3      % | 11.0     % | 82.6     %
+4     | Submarine  | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+
+--- WEAPON PERFORMANCE (Actual vs Expected) ---
+Note: Expected % includes 0.8 human reliability factor.
+WEAPON          | THREAT          | ATTEMPTS   | OBSERVED %   | EXPECTED %  
+--------------------------------------------------------------------------------
+ATT             | YU-4            | 4535       | 24.0         | 24.0        
+ESSM            | YJ-12           | 327        | 20.8         | 24.0        
+EW              | DF-26           | 27300      | 15.7         | 16.0        
+EW              | KH-47M2         | 15718      | 16.0         | 16.0        
+EW              | YJ-12           | 10477      | 36.2         | 36.0        
+GHVP            | DF-26           | 40391      | 19.9         | 20.0        
+GHVP            | KH-47M2         | 42653      | 20.2         | 20.0        
+GHVP            | YJ-12           | 9763       | 36.7         | 36.0        
+SM-2            | KH-47M2         | 20330      | 12.2         | 12.0        
+SM-2            | YJ-12           | 5766       | 24.7         | 24.0        
+SM-3            | DF-26           | 91694      | 36.1         | 36.0        
+SM-6            | DF-26           | 48410      | 24.2         | 24.0        
+SM-6            | KH-47M2         | 53875      | 24.0         | 24.0        
+SM-6            | YJ-12           | 26634      | 48.1         | 48.0        
+Sensor          | Submarine_Suppression | 10713      | 100.0        | 0.0         

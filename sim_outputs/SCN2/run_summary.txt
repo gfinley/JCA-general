@@ -1,0 +1,112 @@
+=== SUMMARY: SCN2 ===
+Total Runs: 1000
+Average Survivors: 63.60
+Average Tonnage: 1,153,800
+
+--- AVERAGE DEFENSIVE AMMO EXPENDED (Total Fleet) ---
+ATT: 3.1
+Decoy_Countermeasures: 0.1
+ESSM: 0.3
+SM-2: 20.1
+SM-3: 47.3
+SM-6: 57.0
+
+--- AVERAGE AMMO EXPENDED PER DDG ---
+DDG_1_1: ATT=0.2, SM-2=1.1, SM-3=2.8, SM-6=3.2
+DDG_2_1: ATT=0.2, SM-2=1.1, SM-3=2.6, SM-6=3.4
+DDG_3_1: ATT=0.2, SM-2=1.0, SM-3=2.7, SM-6=3.2
+DDG_4_1: ATT=0.2, SM-2=1.1, SM-3=2.8, SM-6=3.3
+DDG_5_1: ATT=0.2, SM-2=1.1, SM-3=3.0, SM-6=3.4
+DDG_6_1: ATT=0.2, SM-2=1.0, SM-3=2.8, SM-6=3.1
+DDG_7_1: ATT=0.2, SM-2=1.0, SM-3=2.8, SM-6=3.2
+DDG_8_1: ATT=0.2, SM-2=1.1, SM-3=2.9, SM-6=3.3
+DDG_9_1: ATT=0.2, SM-2=1.0, SM-3=3.0, SM-6=3.3
+DDG_10_1: ATT=0.2, SM-2=1.1, SM-3=2.8, SM-6=3.3
+LCS_1_1: No significant usage
+LCS_6_1: No significant usage
+LCS_9_1: No significant usage
+LCS_3_1: No significant usage
+LCS_7_1: No significant usage
+LCS_5_1: No significant usage
+LCS_8_1: No significant usage
+LCS_2_1: No significant usage
+LCS_10_1: No significant usage
+LCS_4_1: No significant usage
+DDG_1_2: ATT=0.1, SM-2=1.0, SM-3=1.8, SM-6=2.4
+DDG_2_2: ATT=0.1, SM-2=1.0, SM-3=1.8, SM-6=2.5
+DDG_3_2: ATT=0.1, SM-2=0.9, SM-3=1.8, SM-6=2.4
+DDG_4_2: ATT=0.1, SM-2=1.0, SM-3=1.9, SM-6=2.4
+DDG_5_2: ATT=0.1, SM-2=1.0, SM-3=2.0, SM-6=2.5
+DDG_6_2: ATT=0.1, SM-2=0.9, SM-3=1.9, SM-6=2.4
+DDG_7_2: ATT=0.1, SM-2=0.9, SM-3=1.9, SM-6=2.4
+DDG_8_2: ATT=0.2, SM-2=1.0, SM-3=1.9, SM-6=2.5
+DDG_9_2: ATT=0.1, SM-2=0.9, SM-3=2.0, SM-6=2.4
+DDG_10_2: ATT=0.1, SM-2=0.9, SM-3=1.9, SM-6=2.4
+
+--- TOTAL AMMUNITION EXPENDED (All Runs) ---
+ATT: 3128.0
+Decoy_Countermeasures: 99.0
+ESSM: 262.0
+SM-2: 20142.0
+SM-3: 47279.0
+SM-6: 57012.0
+
+--- LOSS CAUSES (Total Ships Sunk) ---
+KH-47M2: 8494
+DF-26: 8064
+YJ-12: 1192
+YU-4: 1039
+
+--- TARGET DISTRIBUTION (All Ships) ---
+DDG_1: 0
+DDG_2: 0
+Decoy_1: 0
+LCS_1: 0
+T_0: 0
+T_1: 0
+T_2: 0
+T_3: 0
+T_4: 0
+
+--- ATTACK FREQUENCY PER DAY (By Type) ---
+DAY   | TYPE       | 0 ATTACKS  | 1 ATTACK   | 2 ATTACKS  | 3+ ATTACKS
+----------------------------------------------------------------------
+1     | Missile    | 1.0      % | 3.9      % | 12.3     % | 82.8     %
+1     | Bomber     | 9.6      % | 24.9     % | 28.8     % | 36.7     %
+1     | Submarine  | 41.6     % | 35.2     % | 16.3     % | 6.9      %
+2     | Missile    | 11.4     % | 25.8     % | 26.8     % | 36.0     %
+2     | Bomber     | 12.9     % | 26.7     % | 27.9     % | 32.5     %
+2     | Submarine  | 58.6     % | 31.2     % | 8.7      % | 1.5      %
+3     | Missile    | 2.2      % | 13.0     % | 20.2     % | 64.6     %
+3     | Bomber     | 3.0      % | 13.8     % | 21.0     % | 62.2     %
+3     | Submarine  | 58.2     % | 33.4     % | 6.9      % | 1.5      %
+4     | Missile    | 0.9      % | 4.1      % | 11.8     % | 83.2     %
+4     | Bomber     | 0.3      % | 2.6      % | 9.4      % | 87.7     %
+4     | Submarine  | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+
+--- WEAPON PERFORMANCE (Actual vs Expected) ---
+Note: Expected % includes 0.8 human reliability factor.
+WEAPON          | THREAT          | ATTEMPTS   | OBSERVED %   | EXPECTED %  
+--------------------------------------------------------------------------------
+ATT             | YU-4            | 3128       | 24.3         | 24.0        
+Decoy_10_1      | YU-4            | 9          | 44.4         | 0.0         
+Decoy_1_1       | YU-4            | 12         | 33.3         | 0.0         
+Decoy_2_1       | YU-4            | 13         | 15.4         | 0.0         
+Decoy_3_1       | YU-4            | 9          | 0.0          | 0.0         
+Decoy_4_1       | YU-4            | 9          | 44.4         | 0.0         
+Decoy_5_1       | YU-4            | 5          | 0.0          | 0.0         
+Decoy_6_1       | YU-4            | 7          | 14.3         | 0.0         
+Decoy_7_1       | YU-4            | 8          | 75.0         | 0.0         
+Decoy_8_1       | YU-4            | 17         | 52.9         | 0.0         
+Decoy_9_1       | YU-4            | 10         | 20.0         | 0.0         
+ESSM            | YJ-12           | 262        | 18.7         | 24.0        
+EW              | DF-26           | 12811      | 15.9         | 16.0        
+EW              | KH-47M2         | 7401       | 15.8         | 16.0        
+EW              | YJ-12           | 3087       | 35.3         | 36.0        
+SM-2            | KH-47M2         | 17519      | 12.1         | 12.0        
+SM-2            | YJ-12           | 2623       | 23.4         | 24.0        
+SM-3            | DF-26           | 47279      | 35.7         | 36.0        
+SM-6            | DF-26           | 21983      | 24.2         | 24.0        
+SM-6            | KH-47M2         | 27438      | 23.5         | 24.0        
+SM-6            | YJ-12           | 7591       | 47.5         | 48.0        
+Sensor          | Submarine_Suppression | 11864      | 100.0        | 0.0         

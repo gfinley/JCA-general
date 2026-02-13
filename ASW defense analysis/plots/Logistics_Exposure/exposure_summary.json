@@ -1,0 +1,68 @@
+{
+    "Convoy_CSV": [
+        {
+            "Day": 1,
+            "Exposed_Hexes": 8858,
+            "Exposed_Area_NM2": 13329.466334404757
+        },
+        {
+            "Day": 2,
+            "Exposed_Hexes": 8833,
+            "Exposed_Area_NM2": 13291.846481349878
+        },
+        {
+            "Day": 3,
+            "Exposed_Hexes": 9014,
+            "Exposed_Area_NM2": 13564.214217467203
+        },
+        {
+            "Day": 4,
+            "Exposed_Hexes": 4387,
+            "Exposed_Area_NM2": 6601.531814070181
+        }
+    ],
+    "50_Ships_CSV": [
+        {
+            "Day": 1,
+            "Exposed_Hexes": 24365,
+            "Exposed_Area_NM2": 36664.308787285154
+        },
+        {
+            "Day": 2,
+            "Exposed_Hexes": 54099,
+            "Exposed_Area_NM2": 81407.85721663614
+        },
+        {
+            "Day": 3,
+            "Exposed_Hexes": 86972,
+            "Exposed_Area_NM2": 130874.95439555774
+        },
+        {
+            "Day": 4,
+            "Exposed_Hexes": 77649,
+            "Exposed_Area_NM2": 116845.75879433223
+        }
+    ],
+    "150_Ships_CSV": [
+        {
+            "Day": 1,
+            "Exposed_Hexes": 24268,
+            "Exposed_Area_NM2": 36518.34375743222
+        },
+        {
+            "Day": 2,
+            "Exposed_Hexes": 56274,
+            "Exposed_Area_NM2": 84680.78443241061
+        },
+        {
+            "Day": 3,
+            "Exposed_Hexes": 87028,
+            "Exposed_Area_NM2": 130959.22286640067
+        },
+        {
+            "Day": 4,
+            "Exposed_Hexes": 99719,
+            "Exposed_Area_NM2": 150056.56507117947
+        }
+    ]
+}

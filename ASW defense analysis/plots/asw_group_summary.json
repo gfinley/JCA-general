@@ -1,0 +1,514 @@
+{
+    "Convoy": {
+        "1_Groups": [
+            {
+                "Day": 1,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 2184.961065427377,
+                "Blue_Search_Area_NM2": 562.7930017009911,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 2184.961065427377,
+                "Pd_Spatial": 0.0,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 2,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 2157.874771227864,
+                "Blue_Search_Area_NM2": 544.7354722346491,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 2157.874771227864,
+                "Pd_Spatial": 0.0,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 3,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 1096.994915080274,
+                "Blue_Search_Area_NM2": 570.3169723119669,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 793.026502396851,
+                "Pd_Spatial": 0.27709190672153633,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 4,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 2284.2774774922577,
+                "Blue_Search_Area_NM2": 580.850531167333,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 2174.4275065720108,
+                "Pd_Spatial": 0.04808959156785244,
+                "Pd_Swept": 1.0
+            }
+        ]
+    },
+    "50_Ships": {
+        "1_Groups": [
+            {
+                "Day": 1,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 15670.92598854043,
+                "Blue_Search_Area_NM2": 543.2306781124539,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 15646.849282585308,
+                "Pd_Spatial": 0.0015363933166890724,
+                "Pd_Swept": 0.7823357969676246
+            },
+            {
+                "Day": 2,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 48660.527529424995,
+                "Blue_Search_Area_NM2": 532.6971192570878,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 48555.19194087134,
+                "Pd_Spatial": 0.0021647029718279373,
+                "Pd_Swept": 0.2519480777320358
+            },
+            {
+                "Day": 3,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 25190.253605547034,
+                "Blue_Search_Area_NM2": 577.8409429229428,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 24704.205104077995,
+                "Pd_Spatial": 0.01929510155316607,
+                "Pd_Swept": 0.48669324908129286
+            },
+            {
+                "Day": 4,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 10304.830148792478,
+                "Blue_Search_Area_NM2": 592.8888841448943,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 9949.69873595442,
+                "Pd_Spatial": 0.0344626168224299,
+                "Pd_Swept": 1.0
+            }
+        ],
+        "2_Groups": [
+            {
+                "Day": 1,
+                "Groups": 2,
+                "Red_Threat_Area_NM2": 15670.92598854043,
+                "Blue_Search_Area_NM2": 1074.4230032473465,
+                "Blue_Search_Area_Theoretical_NM2": 1768.4517849308795,
+                "Swept_Area_NM2": 24519.852744930875,
+                "Hiding_Area_NM2": 15409.091811278471,
+                "Pd_Spatial": 0.016708277318993662,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 2,
+                "Groups": 2,
+                "Red_Threat_Area_NM2": 48660.527529424995,
+                "Blue_Search_Area_NM2": 1063.8894443919805,
+                "Blue_Search_Area_Theoretical_NM2": 1768.4517849308795,
+                "Swept_Area_NM2": 24519.852744930875,
+                "Hiding_Area_NM2": 48490.48579361694,
+                "Pd_Spatial": 0.0034944490830936697,
+                "Pd_Swept": 0.5038961554640716
+            },
+            {
+                "Day": 3,
+                "Groups": 2,
+                "Red_Threat_Area_NM2": 25190.253605547034,
+                "Blue_Search_Area_NM2": 1143.6435328683242,
+                "Blue_Search_Area_Theoretical_NM2": 1768.4517849308795,
+                "Swept_Area_NM2": 24519.852744930875,
+                "Hiding_Area_NM2": 24481.49557399311,
+                "Pd_Spatial": 0.028136200716845878,
+                "Pd_Swept": 0.9733864981625857
+            },
+            {
+                "Day": 4,
+                "Groups": 2,
+                "Red_Threat_Area_NM2": 10304.830148792478,
+                "Blue_Search_Area_NM2": 1179.758591801008,
+                "Blue_Search_Area_Theoretical_NM2": 1768.4517849308795,
+                "Swept_Area_NM2": 24519.852744930875,
+                "Hiding_Area_NM2": 9194.292086612448,
+                "Pd_Spatial": 0.10776869158878505,
+                "Pd_Swept": 1.0
+            }
+        ],
+        "3_Groups": [
+            {
+                "Day": 1,
+                "Groups": 3,
+                "Red_Threat_Area_NM2": 15670.92598854043,
+                "Blue_Search_Area_NM2": 1665.8070932700457,
+                "Blue_Search_Area_Theoretical_NM2": 2652.6776773963193,
+                "Swept_Area_NM2": 36779.77911739631,
+                "Hiding_Area_NM2": 15177.353516460416,
+                "Pd_Spatial": 0.031496062992125984,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 2,
+                "Groups": 3,
+                "Red_Threat_Area_NM2": 48660.527529424995,
+                "Blue_Search_Area_NM2": 1625.1776519707764,
+                "Blue_Search_Area_Theoretical_NM2": 2652.6776773963193,
+                "Swept_Area_NM2": 36779.77911739631,
+                "Hiding_Area_NM2": 48302.38652834255,
+                "Pd_Spatial": 0.007359990104214986,
+                "Pd_Swept": 0.7558442331961075
+            },
+            {
+                "Day": 3,
+                "Groups": 3,
+                "Red_Threat_Area_NM2": 25190.253605547034,
+                "Blue_Search_Area_NM2": 1703.4269463249248,
+                "Blue_Search_Area_Theoretical_NM2": 2652.6776773963193,
+                "Swept_Area_NM2": 36779.77911739631,
+                "Hiding_Area_NM2": 24347.56889711774,
+                "Pd_Spatial": 0.03345280764635603,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 4,
+                "Groups": 3,
+                "Red_Threat_Area_NM2": 10304.830148792478,
+                "Blue_Search_Area_NM2": 1768.133093579317,
+                "Blue_Search_Area_Theoretical_NM2": 2652.6776773963193,
+                "Swept_Area_NM2": 36779.77911739631,
+                "Hiding_Area_NM2": 8622.470320178285,
+                "Pd_Spatial": 0.16325934579439252,
+                "Pd_Swept": 1.0
+            }
+        ],
+        "4_Groups": [
+            {
+                "Day": 1,
+                "Groups": 4,
+                "Red_Threat_Area_NM2": 15670.92598854043,
+                "Blue_Search_Area_NM2": 2198.5042125271334,
+                "Blue_Search_Area_Theoretical_NM2": 3536.903569861759,
+                "Swept_Area_NM2": 49039.70548986175,
+                "Hiding_Area_NM2": 15150.267222260904,
+                "Pd_Spatial": 0.03322450547340119,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 2,
+                "Groups": 4,
+                "Red_Threat_Area_NM2": 48660.527529424995,
+                "Blue_Search_Area_NM2": 2183.456271305182,
+                "Blue_Search_Area_Theoretical_NM2": 3536.903569861759,
+                "Swept_Area_NM2": 49039.70548986175,
+                "Hiding_Area_NM2": 48273.79544002084,
+                "Pd_Spatial": 0.007947552339425425,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 3,
+                "Groups": 4,
+                "Red_Threat_Area_NM2": 25190.253605547034,
+                "Blue_Search_Area_NM2": 2303.839801080795,
+                "Blue_Search_Area_Theoretical_NM2": 3536.903569861759,
+                "Swept_Area_NM2": 49039.70548986175,
+                "Hiding_Area_NM2": 24401.741485516766,
+                "Pd_Spatial": 0.03130227001194743,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 4,
+                "Groups": 4,
+                "Red_Threat_Area_NM2": 10304.830148792478,
+                "Blue_Search_Area_NM2": 2353.4980071132354,
+                "Blue_Search_Area_Theoretical_NM2": 3536.903569861759,
+                "Swept_Area_NM2": 49039.70548986175,
+                "Hiding_Area_NM2": 8085.258818554612,
+                "Pd_Spatial": 0.21539135514018692,
+                "Pd_Swept": 1.0
+            }
+        ],
+        "5_Groups": [
+            {
+                "Day": 1,
+                "Groups": 5,
+                "Red_Threat_Area_NM2": 15670.92598854043,
+                "Blue_Search_Area_NM2": 2756.7828318615393,
+                "Blue_Search_Area_Theoretical_NM2": 4421.129462327199,
+                "Swept_Area_NM2": 61299.63186232719,
+                "Hiding_Area_NM2": 14995.273427674801,
+                "Pd_Spatial": 0.04311503744958709,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 2,
+                "Groups": 5,
+                "Red_Threat_Area_NM2": 48660.527529424995,
+                "Blue_Search_Area_NM2": 2746.249273006173,
+                "Blue_Search_Area_Theoretical_NM2": 4421.129462327199,
+                "Swept_Area_NM2": 61299.63186232719,
+                "Hiding_Area_NM2": 48219.62285162181,
+                "Pd_Spatial": 0.009060828153508366,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 3,
+                "Groups": 5,
+                "Red_Threat_Area_NM2": 25190.253605547034,
+                "Blue_Search_Area_NM2": 2908.7670382032506,
+                "Blue_Search_Area_Theoretical_NM2": 4421.129462327199,
+                "Swept_Area_NM2": 61299.63186232719,
+                "Hiding_Area_NM2": 24275.338779252375,
+                "Pd_Spatial": 0.03632019115890084,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 4,
+                "Groups": 5,
+                "Red_Threat_Area_NM2": 10304.830148792478,
+                "Blue_Search_Area_NM2": 2883.185538125933,
+                "Blue_Search_Area_Theoretical_NM2": 4421.129462327199,
+                "Swept_Area_NM2": 61299.63186232719,
+                "Hiding_Area_NM2": 7591.686346474598,
+                "Pd_Spatial": 0.2632885514018692,
+                "Pd_Swept": 1.0
+            }
+        ]
+    },
+    "150_Ships": {
+        "1_Groups": [
+            {
+                "Day": 1,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 15831.938959615312,
+                "Blue_Search_Area_NM2": 526.6779427683072,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 15831.938959615312,
+                "Pd_Spatial": 0.0,
+                "Pd_Swept": 0.7743793355784472
+            },
+            {
+                "Day": 2,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 52071.89580444143,
+                "Blue_Search_Area_NM2": 556.7738252122105,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 51637.01030312703,
+                "Pd_Spatial": 0.008351635649057913,
+                "Pd_Swept": 0.23544228960874009
+            },
+            {
+                "Day": 3,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 37227.10178898615,
+                "Blue_Search_Area_NM2": 598.908060633675,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 36832.84572897101,
+                "Pd_Spatial": 0.010590565503860302,
+                "Pd_Swept": 0.32932798373502736
+            },
+            {
+                "Day": 4,
+                "Groups": 1,
+                "Red_Threat_Area_NM2": 9231.911939667327,
+                "Blue_Search_Area_NM2": 586.8697076561136,
+                "Blue_Search_Area_Theoretical_NM2": 884.2258924654398,
+                "Swept_Area_NM2": 12259.926372465437,
+                "Hiding_Area_NM2": 8775.959320642192,
+                "Pd_Spatial": 0.04938875305623472,
+                "Pd_Swept": 1.0
+            }
+        ],
+        "2_Groups": [
+            {
+                "Day": 1,
+                "Groups": 2,
+                "Red_Threat_Area_NM2": 15831.938959615312,
+                "Blue_Search_Area_NM2": 1086.4613562249078,
+                "Blue_Search_Area_Theoretical_NM2": 1768.4517849308795,
+                "Swept_Area_NM2": 24519.852744930875,
+                "Hiding_Area_NM2": 15302.251428602616,
+                "Pd_Spatial": 0.03345689573234483,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 2,
+                "Groups": 2,
+                "Red_Threat_Area_NM2": 52071.89580444143,
+                "Blue_Search_Area_NM2": 1096.994915080274,
+                "Blue_Search_Area_Theoretical_NM2": 1768.4517849308795,
+                "Swept_Area_NM2": 24519.852744930875,
+                "Hiding_Area_NM2": 52071.89580444143,
+                "Pd_Spatial": 0.0,
+                "Pd_Swept": 0.47088457921748017
+            },
+            {
+                "Day": 3,
+                "Groups": 2,
+                "Red_Threat_Area_NM2": 37227.10178898615,
+                "Blue_Search_Area_NM2": 1164.7106505790564,
+                "Blue_Search_Area_Theoretical_NM2": 1768.4517849308795,
+                "Swept_Area_NM2": 24519.852744930875,
+                "Hiding_Area_NM2": 36631.20331659686,
+                "Pd_Spatial": 0.01600711427301023,
+                "Pd_Swept": 0.6586559674700547
+            },
+            {
+                "Day": 4,
+                "Groups": 2,
+                "Red_Threat_Area_NM2": 9231.911939667327,
+                "Blue_Search_Area_NM2": 1164.7106505790564,
+                "Blue_Search_Area_Theoretical_NM2": 1768.4517849308795,
+                "Swept_Area_NM2": 24519.852744930875,
+                "Hiding_Area_NM2": 8229.719054285348,
+                "Pd_Spatial": 0.10855745721271394,
+                "Pd_Swept": 1.0
+            }
+        ],
+        "3_Groups": [
+            {
+                "Day": 1,
+                "Groups": 3,
+                "Red_Threat_Area_NM2": 15831.938959615312,
+                "Blue_Search_Area_NM2": 1661.2927109034604,
+                "Blue_Search_Area_Theoretical_NM2": 2652.6776773963193,
+                "Swept_Area_NM2": 36779.77911739631,
+                "Hiding_Area_NM2": 15827.424577248727,
+                "Pd_Spatial": 0.00028514399771884804,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 2,
+                "Groups": 3,
+                "Red_Threat_Area_NM2": 52071.89580444143,
+                "Blue_Search_Area_NM2": 1628.1872402151666,
+                "Blue_Search_Area_Theoretical_NM2": 2652.6776773963193,
+                "Swept_Area_NM2": 36779.77911739631,
+                "Hiding_Area_NM2": 50925.24268332872,
+                "Pd_Spatial": 0.022020575655993527,
+                "Pd_Swept": 0.7063268688262203
+            },
+            {
+                "Day": 3,
+                "Groups": 3,
+                "Red_Threat_Area_NM2": 37227.10178898615,
+                "Blue_Search_Area_NM2": 1715.465299302486,
+                "Blue_Search_Area_Theoretical_NM2": 2652.6776773963193,
+                "Swept_Area_NM2": 36779.77911739631,
+                "Hiding_Area_NM2": 36620.669757741496,
+                "Pd_Spatial": 0.0162900683131897,
+                "Pd_Swept": 0.9879839512050821
+            },
+            {
+                "Day": 4,
+                "Groups": 3,
+                "Red_Threat_Area_NM2": 9231.911939667327,
+                "Blue_Search_Area_NM2": 1747.0659758685845,
+                "Blue_Search_Area_Theoretical_NM2": 2652.6776773963193,
+                "Swept_Area_NM2": 36779.77911739631,
+                "Hiding_Area_NM2": 7594.6959347189895,
+                "Pd_Spatial": 0.17734311328443358,
+                "Pd_Swept": 1.0
+            }
+        ],
+        "4_Groups": [
+            {
+                "Day": 1,
+                "Groups": 4,
+                "Red_Threat_Area_NM2": 15831.938959615312,
+                "Blue_Search_Area_NM2": 2216.5617419934756,
+                "Blue_Search_Area_Theoretical_NM2": 3536.903569861759,
+                "Swept_Area_NM2": 49039.70548986175,
+                "Hiding_Area_NM2": 15323.318546313349,
+                "Pd_Spatial": 0.03212622374299021,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 2,
+                "Groups": 4,
+                "Red_Threat_Area_NM2": 52071.89580444143,
+                "Blue_Search_Area_NM2": 2166.9035359610352,
+                "Blue_Search_Area_Theoretical_NM2": 3536.903569861759,
+                "Swept_Area_NM2": 49039.70548986175,
+                "Hiding_Area_NM2": 50824.42147714164,
+                "Pd_Spatial": 0.023956768003698996,
+                "Pd_Swept": 0.9417691584349603
+            },
+            {
+                "Day": 3,
+                "Groups": 4,
+                "Red_Threat_Area_NM2": 37227.10178898615,
+                "Blue_Search_Area_NM2": 2281.2678892478675,
+                "Blue_Search_Area_Theoretical_NM2": 3536.903569861759,
+                "Swept_Area_NM2": 49039.70548986175,
+                "Hiding_Area_NM2": 36137.63084451685,
+                "Pd_Spatial": 0.029265532155705567,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 4,
+                "Groups": 4,
+                "Red_Threat_Area_NM2": 9231.911939667327,
+                "Blue_Search_Area_NM2": 2324.9069187915275,
+                "Blue_Search_Area_Theoretical_NM2": 3536.903569861759,
+                "Swept_Area_NM2": 49039.70548986175,
+                "Hiding_Area_NM2": 7066.513197828487,
+                "Pd_Spatial": 0.2345558272208639,
+                "Pd_Swept": 1.0
+            }
+        ],
+        "5_Groups": [
+            {
+                "Day": 1,
+                "Groups": 5,
+                "Red_Threat_Area_NM2": 15831.938959615312,
+                "Blue_Search_Area_NM2": 2783.869126061052,
+                "Blue_Search_Area_Theoretical_NM2": 4421.129462327199,
+                "Swept_Area_NM2": 61299.63186232719,
+                "Hiding_Area_NM2": 15360.938399368228,
+                "Pd_Spatial": 0.02975002376199981,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 2,
+                "Groups": 5,
+                "Red_Threat_Area_NM2": 52071.89580444143,
+                "Blue_Search_Area_NM2": 2755.278037739344,
+                "Blue_Search_Area_Theoretical_NM2": 4421.129462327199,
+                "Swept_Area_NM2": 61299.63186232719,
+                "Hiding_Area_NM2": 50255.609298951866,
+                "Pd_Spatial": 0.03488036065194775,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 3,
+                "Groups": 5,
+                "Red_Threat_Area_NM2": 37227.10178898615,
+                "Blue_Search_Area_NM2": 2854.594449804225,
+                "Blue_Search_Area_Theoretical_NM2": 4421.129462327199,
+                "Swept_Area_NM2": 61299.63186232719,
+                "Hiding_Area_NM2": 35759.92751984586,
+                "Pd_Spatial": 0.0394114555964267,
+                "Pd_Swept": 1.0
+            },
+            {
+                "Day": 4,
+                "Groups": 5,
+                "Red_Threat_Area_NM2": 9231.911939667327,
+                "Blue_Search_Area_NM2": 2898.2334793478844,
+                "Blue_Search_Area_Theoretical_NM2": 4421.129462327199,
+                "Swept_Area_NM2": 61299.63186232719,
+                "Hiding_Area_NM2": 6681.285902546525,
+                "Pd_Spatial": 0.2762836185819071,
+                "Pd_Swept": 1.0
+            }
+        ]
+    }
+}

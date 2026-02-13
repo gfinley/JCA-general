@@ -1,0 +1,33 @@
+=== SUMMARY: SCN1_mod,SCN2_mod ===
+Total Runs: 50
+Average Survivors: 0.00
+Average Tonnage: 0
+
+--- AVERAGE DEFENSIVE AMMO EXPENDED (Total Fleet) ---
+
+--- TOTAL AMMUNITION EXPENDED (All Runs) ---
+
+--- LOSS CAUSES (Total Ships Sunk) ---
+
+--- TARGET DISTRIBUTION (All Ships) ---
+
+--- ATTACK FREQUENCY PER DAY (By Type) ---
+DAY   | TYPE       | 0 ATTACKS  | 1 ATTACK   | 2 ATTACKS  | 3+ ATTACKS
+----------------------------------------------------------------------
+1     | Missile    | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+1     | Bomber     | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+1     | Submarine  | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+2     | Missile    | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+2     | Bomber     | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+2     | Submarine  | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+3     | Missile    | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+3     | Bomber     | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+3     | Submarine  | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+4     | Missile    | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+4     | Bomber     | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+4     | Submarine  | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+
+--- WEAPON PERFORMANCE (Actual vs Expected) ---
+Note: Expected % includes 0.8 human reliability factor.
+WEAPON          | THREAT          | ATTEMPTS   | OBSERVED %   | EXPECTED %  
+--------------------------------------------------------------------------------

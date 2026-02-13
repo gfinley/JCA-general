@@ -1,0 +1,123 @@
+=== SUMMARY: SCN5 ===
+Total Runs: 1000
+Average Survivors: 35.40
+Average Tonnage: 936,960
+
+--- AVERAGE DEFENSIVE AMMO EXPENDED (Total Fleet) ---
+ATT: 0.8
+ESSM: 0.4
+SM-2: 25.0
+SM-3: 45.3
+SM-6: 81.7
+
+--- AVERAGE AMMO EXPENDED PER DDG ---
+DDG_1: ATT=0.2, SM-2=4.7, SM-3=10.1, SM-6=17.0
+DDG_2: ATT=0.2, SM-2=4.6, SM-3=9.2, SM-6=15.5
+DDG_3: ATT=0.1, SM-2=4.2, SM-3=8.4, SM-6=14.3
+DDG_4: ATT=0.1, SM-2=4.0, SM-3=7.3, SM-6=13.2
+DDG_5: ATT=0.1, SM-2=3.7, SM-3=5.8, SM-6=11.3
+DDG_6: ATT=0.1, SM-2=3.8, SM-3=4.7, SM-6=10.5
+
+--- TOTAL AMMUNITION EXPENDED (All Runs) ---
+ATT: 822.0
+ESSM: 373.0
+SM-2: 25001.0
+SM-3: 45349.0
+SM-6: 81720.0
+
+--- LOSS CAUSES (Total Ships Sunk) ---
+KH-47M2: 10985
+YJ-12: 5630
+DF-26: 2716
+YU-4: 1265
+
+--- TARGET DISTRIBUTION (All Ships) ---
+T_30: 1213
+T_22: 1191
+T_40: 1168
+T_26: 1149
+T_15: 1116
+T_7: 1116
+T_8: 1112
+T_24: 1108
+T_45: 1106
+T_43: 1090
+T_35: 1080
+T_49: 1065
+T_44: 1064
+T_37: 1062
+T_34: 1057
+T_3: 1044
+T_12: 1041
+T_36: 1038
+T_6: 1022
+DDG_5: 1021
+T_21: 1018
+T_39: 1012
+T_29: 1009
+T_18: 1007
+T_41: 1007
+T_25: 1001
+DDG_4: 1000
+T_0: 999
+T_47: 996
+T_16: 990
+T_33: 990
+DDG_6: 982
+T_11: 975
+T_9: 973
+T_10: 970
+T_23: 960
+T_31: 959
+T_1: 957
+T_13: 954
+T_20: 953
+T_38: 944
+T_5: 944
+T_2: 943
+T_14: 937
+T_48: 929
+T_42: 918
+T_17: 906
+DDG_1: 895
+T_27: 893
+T_46: 858
+DDG_2: 853
+T_28: 852
+T_32: 838
+T_4: 814
+T_19: 808
+DDG_3: 741
+
+--- ATTACK FREQUENCY PER DAY (By Type) ---
+DAY   | TYPE       | 0 ATTACKS  | 1 ATTACK   | 2 ATTACKS  | 3+ ATTACKS
+----------------------------------------------------------------------
+1     | Missile    | 42.5     % | 37.9     % | 15.1     % | 4.5      %
+1     | Bomber     | 42.5     % | 37.9     % | 15.1     % | 4.5      %
+1     | Submarine  | 81.5     % | 16.3     % | 2.0      % | 0.2      %
+2     | Missile    | 59.5     % | 31.4     % | 7.6      % | 1.5      %
+2     | Bomber     | 59.5     % | 31.4     % | 7.6      % | 1.5      %
+2     | Submarine  | 78.8     % | 19.0     % | 2.0      % | 0.2      %
+3     | Missile    | 46.1     % | 34.8     % | 14.9     % | 4.2      %
+3     | Bomber     | 46.1     % | 34.8     % | 14.9     % | 4.2      %
+3     | Submarine  | 77.9     % | 20.0     % | 2.0      % | 0.1      %
+4     | Missile    | 32.5     % | 33.6     % | 22.0     % | 11.9     %
+4     | Bomber     | 32.5     % | 33.6     % | 22.0     % | 11.9     %
+4     | Submarine  | 62.0     % | 28.2     % | 7.6      % | 2.2      %
+
+--- WEAPON PERFORMANCE (Actual vs Expected) ---
+Note: Expected % includes 0.8 human reliability factor.
+WEAPON          | THREAT          | ATTEMPTS   | OBSERVED %   | EXPECTED %  
+--------------------------------------------------------------------------------
+ATT             | YU-4            | 822        | 22.9         | 24.0        
+ESSM            | YJ-12           | 373        | 22.0         | 24.0        
+EW              | DF-26           | 2456       | 15.8         | 16.0        
+EW              | KH-47M2         | 2885       | 16.7         | 16.0        
+EW              | YJ-12           | 2543       | 35.8         | 36.0        
+SM-2            | KH-47M2         | 17378      | 12.4         | 12.0        
+SM-2            | YJ-12           | 7623       | 23.7         | 24.0        
+SM-3            | DF-26           | 45349      | 35.7         | 36.0        
+SM-6            | DF-26           | 9075       | 23.0         | 24.0        
+SM-6            | KH-47M2         | 43887      | 23.9         | 24.0        
+SM-6            | YJ-12           | 28758      | 47.9         | 48.0        
+Sensor          | Submarine_Suppression | 534        | 100.0        | 0.0         

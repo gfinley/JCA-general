@@ -1,0 +1,5 @@
+RunID,Scenario,Timestamp,Days_Survived,Ships_Started,Ships_Survived,Tonnage_Delivered,Total_Threats_Engaged,SM6_Expended
+a3347935,SCN1_Distributed_10Fleet,2026-02-07T13:12:09.262491,4,8,8,100000,87,29
+c83f46cc,SCN1_Distributed_10Fleet,2026-02-07T13:13:42.665340,4,8,8,150000,0,0
+eb2dce38,SCN1_Distributed_10Fleet,2026-02-07T13:14:18.737226,4,8,8,150000,67,14
+0b07f615,SCN1_Distributed_10Fleet,2026-02-07T13:15:00.371801,4,8,8,150000,27,6

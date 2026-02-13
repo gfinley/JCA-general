@@ -1,0 +1,15 @@
+SCENARIO SHIP BREAKDOWN
+
+| Scenario | Mode | Fleets | Composition Per Fleet | Total Ships |
+| :--- | :--- | :--- | :--- | :--- |
+| SCN1 (Baseline) | Convoy | 10 | 2 DDG, 1 LCS, 5 Transports | 80 |
+| SCN1_mod | Convoy | 1 | 2 DDG, 1 LCS, 5 Transports | 8 |
+| SCN2 (Decoy) | Convoy | 10 | 2 DDG, 1 LCS, 5 Transports, 1 Decoy Ship | 90 |
+| SCN3 (GHVP) | Convoy | 10 | 2 DDG*, 1 LCS*, 5 Transports | 80 |
+| SCN4 (Invincible) | Convoy | 10 | 2 DDG*, 1 LCS*, 5 Transports, 1 Decoy Ship | 90 |
+| SCN5 (50 Ship) | Distributed | 1 | 6 DDG, 50 Transports | 56 |
+| SCN6 (50+GHVP) | Distributed | 1 | 6 DDG*, 50 Transports | 56 |
+| SCN7 (150 Ship) | Distributed | 1 | 6 DDG, 150 Transports | 156 |
+| SCN8 (150+GHVP)| Distributed | 1 | 6 DDG*, 150 Transports | 156 |
+
+*DDG/LCS Advanced variants used.

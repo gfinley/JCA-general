@@ -1,0 +1,91 @@
+{
+  "run_id": "a0804378",
+  "scenario": "SCN_5_DISTRIBUTED_LOW",
+  "start_time": "2026-02-06T17:23:06.119033",
+  "events": [
+    {
+      "timestamp": "2026-02-06T17:23:06.120537",
+      "day": 1,
+      "type": "ENGAGEMENT_FAIL",
+      "details": {
+        "threat_id": "Day1_SUB_1",
+        "defenders": [],
+        "result": "LEAKER"
+      }
+    },
+    {
+      "timestamp": "2026-02-06T17:23:06.120537",
+      "day": 1,
+      "type": "SHIP_SUNK",
+      "details": {
+        "ship_id": "Supply_8",
+        "threat_id": "Day1_SUB_1"
+      }
+    },
+    {
+      "timestamp": "2026-02-06T17:23:06.120537",
+      "day": 2,
+      "type": "ENGAGEMENT_FAIL",
+      "details": {
+        "threat_id": "Day2_ASCM_1",
+        "defenders": [
+          "Frigate_14"
+        ],
+        "result": "LEAKER"
+      }
+    },
+    {
+      "timestamp": "2026-02-06T17:23:06.120537",
+      "day": 2,
+      "type": "SHIP_SUNK",
+      "details": {
+        "ship_id": "Supply_3",
+        "threat_id": "Day2_ASCM_1"
+      }
+    },
+    {
+      "timestamp": "2026-02-06T17:23:06.120537",
+      "day": 2,
+      "type": "ENGAGEMENT",
+      "details": {
+        "threat_id": "Day2_ASCM_2",
+        "defenders": [
+          "Supply_2",
+          "Supply_4",
+          "Supply_5",
+          "Supply_6",
+          "Supply_7",
+          "Supply_9",
+          "Supply_10",
+          "Destroyer_11",
+          "Destroyer_12"
+        ],
+        "result": "INTERCEPTED"
+      }
+    },
+    {
+      "timestamp": "2026-02-06T17:23:06.120537",
+      "day": 4,
+      "type": "ENGAGEMENT",
+      "details": {
+        "threat_id": "Day4_ASCM_1",
+        "defenders": [
+          "Frigate_14"
+        ],
+        "result": "INTERCEPTED"
+      }
+    },
+    {
+      "timestamp": "2026-02-06T17:23:06.120537",
+      "day": 4,
+      "type": "ENGAGEMENT",
+      "details": {
+        "threat_id": "Day4_ASCM_2",
+        "defenders": [
+          "Destroyer_12"
+        ],
+        "result": "INTERCEPTED"
+      }
+    }
+  ]
+}

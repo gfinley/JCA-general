@@ -1,0 +1,12 @@
+{
+  "run_id": "c83f46cc",
+  "scenario": "SCN1_Distributed_10Fleet",
+  "timestamp": "2026-02-07T13:13:42.665340",
+  "events": [],
+  "metadata": {},
+  "stats": {
+    "days_survived": 4,
+    "ships_survived": 8,
+    "tonnage_delivered": 150000
+  }
+}

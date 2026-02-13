@@ -1,0 +1,81 @@
+=== SUMMARY: SCN4_mod ===
+Total Runs: 1000
+Average Survivors: 64.14
+Average Tonnage: 1,164,900
+
+--- AVERAGE DEFENSIVE AMMO EXPENDED (Total Fleet) ---
+ATT: 3.4
+Decoy_Countermeasures: 0.1
+ESSM: 0.3
+GHVP: 219.4
+SM-2: 21.2
+SM-3: 69.6
+SM-6: 101.7
+
+--- AVERAGE AMMO EXPENDED PER DDG ---
+DDG_1_1: ATT=0.2, GHVP=9.5, SM-2=2.0, SM-3=4.0, SM-6=5.9
+LCS_1_1: GHVP=5.5
+DDG_1_2: ATT=0.1, GHVP=7.0, SM-2=0.1, SM-3=2.9, SM-6=4.3
+
+--- TOTAL AMMUNITION EXPENDED (All Runs) ---
+ATT: 3380.0
+Decoy_Countermeasures: 90.0
+ESSM: 260.0
+GHVP: 219360.0
+SM-2: 21200.0
+SM-3: 69590.0
+SM-6: 101680.0
+
+--- LOSS CAUSES (Total Ships Sunk) ---
+KH-47M2: 7910
+DF-26: 7050
+YJ-12: 1310
+YU-4: 1160
+
+--- TARGET DISTRIBUTION (All Ships) ---
+DDG_1: 0
+DDG_2: 0
+Decoy_1: 0
+LCS_1: 0
+T_0: 0
+T_1: 0
+T_2: 0
+T_3: 0
+T_4: 0
+
+--- ATTACK FREQUENCY PER DAY (By Type) ---
+DAY   | TYPE       | 0 ATTACKS  | 1 ATTACK   | 2 ATTACKS  | 3+ ATTACKS
+----------------------------------------------------------------------
+1     | Missile    | 59.0     % | 32.2     % | 7.6      % | 1.2      %
+1     | Bomber     | 79.8     % | 18.8     % | 1.3      % | 0.1      %
+1     | Submarine  | 92.4     % | 7.0      % | 0.5      % | 0.1      %
+2     | Missile    | 80.9     % | 17.3     % | 1.6      % | 0.2      %
+2     | Bomber     | 81.3     % | 17.8     % | 0.8      % | 0.1      %
+2     | Submarine  | 94.2     % | 5.7      % | 0.1      % | 0.0      %
+3     | Missile    | 69.9     % | 25.0     % | 4.6      % | 0.5      %
+3     | Bomber     | 70.2     % | 26.1     % | 3.6      % | 0.1      %
+3     | Submarine  | 93.6     % | 6.4      % | 0.0      % | 0.0      %
+4     | Missile    | 64.8     % | 28.3     % | 5.8      % | 1.1      %
+4     | Bomber     | 58.6     % | 31.5     % | 8.5      % | 1.4      %
+4     | Submarine  | 100.0    % | 0.0      % | 0.0      % | 0.0      %
+
+--- WEAPON PERFORMANCE (Actual vs Expected) ---
+Note: Expected % includes 0.8 human reliability factor.
+WEAPON          | THREAT          | ATTEMPTS   | OBSERVED %   | EXPECTED %  
+--------------------------------------------------------------------------------
+ATT             | YU-4            | 3380       | 21.0         | 24.0        
+Decoy_1_1       | YU-4            | 90         | 66.7         | 0.0         
+ESSM            | YJ-12           | 260        | 15.4         | 24.0        
+EW              | DF-26           | 19980      | 14.7         | 16.0        
+EW              | KH-47M2         | 11390      | 16.9         | 16.0        
+EW              | YJ-12           | 7440       | 35.8         | 36.0        
+GHVP            | DF-26           | 30030      | 19.5         | 20.0        
+GHVP            | KH-47M2         | 35000      | 20.9         | 20.0        
+GHVP            | YJ-12           | 8090       | 36.1         | 36.0        
+SM-2            | KH-47M2         | 16500      | 11.0         | 12.0        
+SM-2            | YJ-12           | 4700       | 21.1         | 24.0        
+SM-3            | DF-26           | 69590      | 35.1         | 36.0        
+SM-6            | DF-26           | 36110      | 24.5         | 24.0        
+SM-6            | KH-47M2         | 44730      | 23.4         | 24.0        
+SM-6            | YJ-12           | 20840      | 45.4         | 48.0        
+Sensor          | Submarine_Suppression | 11910      | 100.0        | 0.0         

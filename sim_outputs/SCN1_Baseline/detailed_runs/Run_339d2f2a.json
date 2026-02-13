@@ -1,0 +1,12 @@
+{
+  "run_id": "339d2f2a",
+  "scenario": "Config_Baseline",
+  "timestamp": "2026-02-09T17:11:24.118326",
+  "events": [],
+  "metadata": {},
+  "stats": {
+    "days_survived": 4,
+    "ships_survived": 8,
+    "tonnage_delivered": 150000
+  }
+}

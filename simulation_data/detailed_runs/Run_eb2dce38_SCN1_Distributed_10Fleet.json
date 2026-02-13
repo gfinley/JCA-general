@@ -1,0 +1,1120 @@
+{
+  "run_id": "eb2dce38",
+  "scenario": "SCN1_Distributed_10Fleet",
+  "timestamp": "2026-02-07T13:14:18.737226",
+  "events": [
+    {
+      "day": 1,
+      "layer": "Status",
+      "threat": "Fleet_Start",
+      "defender": "Fleet",
+      "weapon": "N/A",
+      "outcome": "STATUS",
+      "details": "Alive: 8/8"
+    },
+    {
+      "day": 1,
+      "layer": "Status",
+      "threat": "Salvo_Inbound",
+      "defender": "Aggressor",
+      "weapon": "N/A",
+      "outcome": "SALVO",
+      "details": "10x KH-47M2, 10x YJ-12"
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_0",
+      "defender": "Supply_2_4",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_1",
+      "defender": "Supply_2_5",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer2_Area",
+      "threat": "YJ-12_W1_0_2",
+      "defender": "DDG_2_1",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer2_Area",
+      "threat": "YJ-12_W1_0_2",
+      "defender": "DDG_2_2",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer3_Volume",
+      "threat": "YJ-12_W1_0_2",
+      "defender": "DDG_2_1",
+      "weapon": "SM-2",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer3_Volume",
+      "threat": "YJ-12_W1_0_2",
+      "defender": "DDG_2_2",
+      "weapon": "SM-2",
+      "outcome": "INTERCEPT",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer2_Area",
+      "threat": "YJ-12_W1_0_3",
+      "defender": "DDG_2_1",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer2_Area",
+      "threat": "YJ-12_W1_0_3",
+      "defender": "DDG_2_2",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer3_Volume",
+      "threat": "YJ-12_W1_0_3",
+      "defender": "DDG_2_1",
+      "weapon": "SM-2",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer3_Volume",
+      "threat": "YJ-12_W1_0_3",
+      "defender": "DDG_2_2",
+      "weapon": "SM-2",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer4_Point",
+      "threat": "YJ-12_W1_0_3",
+      "defender": "DDG_2_1",
+      "weapon": "ESSM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer4_Point",
+      "threat": "YJ-12_W1_0_3",
+      "defender": "DDG_2_1",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "YJ-12_W1_0_3",
+      "defender": "DDG_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W1_0_4",
+      "defender": "DDG_2_2",
+      "weapon": "ESSM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W1_0_4",
+      "defender": "DDG_2_2",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_4",
+      "defender": "DDG_2_2",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_5",
+      "defender": "Supply_2_3",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "YJ-12_W1_0_6",
+      "defender": "DDG_2_2",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "YJ-12_W1_0_7",
+      "defender": "Supply_2_4",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_8",
+      "defender": "Supply_2_4",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_9",
+      "defender": "Supply_2_2",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "YJ-12_W1_0_10",
+      "defender": "Supply_2_3",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "YJ-12_W1_0_11",
+      "defender": "Supply_2_3",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_12",
+      "defender": "DDG_2_2",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_13",
+      "defender": "Supply_2_2",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "YJ-12_W1_0_14",
+      "defender": "DDG_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Layer4_Point",
+      "threat": "YJ-12_W1_0_15",
+      "defender": "LCS_2_1",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "YJ-12_W1_0_15",
+      "defender": "LCS_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_16",
+      "defender": "LCS_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "KH-47M2_W1_0_17",
+      "defender": "Supply_2_2",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "YJ-12_W1_0_18",
+      "defender": "Supply_2_5",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Impact",
+      "threat": "YJ-12_W1_0_19",
+      "defender": "DDG_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 1,
+      "layer": "Status",
+      "threat": "Fleet_End",
+      "defender": "Fleet",
+      "weapon": "N/A",
+      "outcome": "STATUS",
+      "details": "Alive: 1/8"
+    },
+    {
+      "day": 3,
+      "layer": "Status",
+      "threat": "Fleet_Start",
+      "defender": "Fleet",
+      "weapon": "N/A",
+      "outcome": "STATUS",
+      "details": "Alive: 1/8"
+    },
+    {
+      "day": 3,
+      "layer": "Status",
+      "threat": "Salvo_Inbound",
+      "defender": "Aggressor",
+      "weapon": "N/A",
+      "outcome": "SALVO",
+      "details": "10x KH-47M2, 10x YJ-12"
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_0",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_1",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_2",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_3",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_4",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_5",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_6",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_7",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_8",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_9",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_10",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_11",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_12",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_13",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_14",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_15",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_16",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "KH-47M2_W3_0_17",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_18",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "YJ-12_W3_0_19",
+      "defender": "Supply_2_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Status",
+      "threat": "Fleet_End",
+      "defender": "Fleet",
+      "weapon": "N/A",
+      "outcome": "STATUS",
+      "details": "Alive: 0/8"
+    },
+    {
+      "day": 3,
+      "layer": "Status",
+      "threat": "Fleet_Start",
+      "defender": "Fleet",
+      "weapon": "N/A",
+      "outcome": "STATUS",
+      "details": "Alive: 8/8"
+    },
+    {
+      "day": 3,
+      "layer": "Status",
+      "threat": "Salvo_Inbound",
+      "defender": "Aggressor",
+      "weapon": "N/A",
+      "outcome": "SALVO",
+      "details": "10x DF-26"
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_0",
+      "defender": "DDG_7_1",
+      "weapon": "SM-3",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_0",
+      "defender": "DDG_7_2",
+      "weapon": "SM-3",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer2_Area",
+      "threat": "DF-26_W3_0_0",
+      "defender": "DDG_7_1",
+      "weapon": "SM-6",
+      "outcome": "INTERCEPT",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_1",
+      "defender": "DDG_7_1",
+      "weapon": "SM-3",
+      "outcome": "INTERCEPT",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_2",
+      "defender": "DDG_7_1",
+      "weapon": "SM-3",
+      "outcome": "INTERCEPT",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_3",
+      "defender": "DDG_7_1",
+      "weapon": "SM-3",
+      "outcome": "INTERCEPT",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_4",
+      "defender": "DDG_7_1",
+      "weapon": "SM-3",
+      "outcome": "INTERCEPT",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_5",
+      "defender": "DDG_7_1",
+      "weapon": "SM-3",
+      "outcome": "INTERCEPT",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_6",
+      "defender": "DDG_7_1",
+      "weapon": "SM-3",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_6",
+      "defender": "DDG_7_2",
+      "weapon": "SM-3",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer2_Area",
+      "threat": "DF-26_W3_0_6",
+      "defender": "DDG_7_1",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer2_Area",
+      "threat": "DF-26_W3_0_6",
+      "defender": "DDG_7_2",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer4_Point",
+      "threat": "DF-26_W3_0_6",
+      "defender": "DDG_7_2",
+      "weapon": "ESSM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer4_Point",
+      "threat": "DF-26_W3_0_6",
+      "defender": "DDG_7_2",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "DF-26_W3_0_6",
+      "defender": "DDG_7_2",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_7",
+      "defender": "DDG_7_1",
+      "weapon": "SM-3",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer2_Area",
+      "threat": "DF-26_W3_0_7",
+      "defender": "DDG_7_1",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "DF-26_W3_0_7",
+      "defender": "Supply_7_1",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "DF-26_W3_0_8",
+      "defender": "Supply_7_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer1_Exo",
+      "threat": "DF-26_W3_0_9",
+      "defender": "DDG_7_1",
+      "weapon": "SM-3",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer2_Area",
+      "threat": "DF-26_W3_0_9",
+      "defender": "DDG_7_1",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Layer4_Point",
+      "threat": "DF-26_W3_0_9",
+      "defender": "LCS_7_1",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Impact",
+      "threat": "DF-26_W3_0_9",
+      "defender": "LCS_7_1",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 3,
+      "layer": "Status",
+      "threat": "Fleet_End",
+      "defender": "Fleet",
+      "weapon": "N/A",
+      "outcome": "STATUS",
+      "details": "Alive: 5/8"
+    },
+    {
+      "day": 4,
+      "layer": "Status",
+      "threat": "Fleet_Start",
+      "defender": "Fleet",
+      "weapon": "N/A",
+      "outcome": "STATUS",
+      "details": "Alive: 8/8"
+    },
+    {
+      "day": 4,
+      "layer": "Status",
+      "threat": "Salvo_Inbound",
+      "defender": "Aggressor",
+      "weapon": "N/A",
+      "outcome": "SALVO",
+      "details": "10x KH-47M2, 10x YJ-12"
+    },
+    {
+      "day": 4,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W4_0_0",
+      "defender": "LCS_8_1",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer5_Soft",
+      "threat": "KH-47M2_W4_0_0",
+      "defender": "LCS_8_1",
+      "weapon": "EW/Decoy",
+      "outcome": "SPOOFED",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W4_0_1",
+      "defender": "DDG_8_2",
+      "weapon": "ESSM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W4_0_1",
+      "defender": "DDG_8_2",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer5_Soft",
+      "threat": "KH-47M2_W4_0_1",
+      "defender": "DDG_8_2",
+      "weapon": "EW/Decoy",
+      "outcome": "SPOOFED",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer2_Area",
+      "threat": "YJ-12_W4_0_2",
+      "defender": "DDG_8_1",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer2_Area",
+      "threat": "YJ-12_W4_0_2",
+      "defender": "DDG_8_2",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer3_Volume",
+      "threat": "YJ-12_W4_0_2",
+      "defender": "DDG_8_1",
+      "weapon": "SM-2",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer3_Volume",
+      "threat": "YJ-12_W4_0_2",
+      "defender": "DDG_8_2",
+      "weapon": "SM-2",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "YJ-12_W4_0_2",
+      "defender": "Supply_8_2",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer2_Area",
+      "threat": "YJ-12_W4_0_3",
+      "defender": "DDG_8_1",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer2_Area",
+      "threat": "YJ-12_W4_0_3",
+      "defender": "DDG_8_2",
+      "weapon": "SM-6",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer3_Volume",
+      "threat": "YJ-12_W4_0_3",
+      "defender": "DDG_8_1",
+      "weapon": "SM-2",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer3_Volume",
+      "threat": "YJ-12_W4_0_3",
+      "defender": "DDG_8_2",
+      "weapon": "SM-2",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "YJ-12_W4_0_3",
+      "defender": "Supply_8_5",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W4_0_4",
+      "defender": "DDG_8_2",
+      "weapon": "ESSM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W4_0_4",
+      "defender": "DDG_8_2",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "KH-47M2_W4_0_4",
+      "defender": "DDG_8_2",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "KH-47M2_W4_0_5",
+      "defender": "Supply_8_1",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer2_Area",
+      "threat": "YJ-12_W4_0_6",
+      "defender": "DDG_8_1",
+      "weapon": "SM-6",
+      "outcome": "INTERCEPT",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "YJ-12_W4_0_7",
+      "defender": "Supply_8_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W4_0_8",
+      "defender": "DDG_8_1",
+      "weapon": "ESSM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W4_0_8",
+      "defender": "DDG_8_1",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "KH-47M2_W4_0_8",
+      "defender": "DDG_8_1",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Layer4_Point",
+      "threat": "KH-47M2_W4_0_9",
+      "defender": "LCS_8_1",
+      "weapon": "RAM",
+      "outcome": "MISS",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "KH-47M2_W4_0_9",
+      "defender": "LCS_8_1",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "YJ-12_W4_0_10",
+      "defender": "Supply_8_3",
+      "weapon": "Hull",
+      "outcome": "HIT_SHIP",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "YJ-12_W4_0_11",
+      "defender": "Supply_8_3",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "KH-47M2_W4_0_12",
+      "defender": "DDG_8_2",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "KH-47M2_W4_0_13",
+      "defender": "DDG_8_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "YJ-12_W4_0_14",
+      "defender": "Supply_8_3",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "YJ-12_W4_0_15",
+      "defender": "LCS_8_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "KH-47M2_W4_0_16",
+      "defender": "Supply_8_3",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "KH-47M2_W4_0_17",
+      "defender": "DDG_8_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "YJ-12_W4_0_18",
+      "defender": "Supply_8_3",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Impact",
+      "threat": "YJ-12_W4_0_19",
+      "defender": "Supply_8_1",
+      "weapon": "Hull",
+      "outcome": "HIT_WRECK",
+      "details": ""
+    },
+    {
+      "day": 4,
+      "layer": "Status",
+      "threat": "Fleet_End",
+      "defender": "Fleet",
+      "weapon": "N/A",
+      "outcome": "STATUS",
+      "details": "Alive: 1/8"
+    }
+  ],
+  "metadata": {},
+  "stats": {
+    "days_survived": 4,
+    "ships_survived": 8,
+    "tonnage_delivered": 150000
+  }
+}

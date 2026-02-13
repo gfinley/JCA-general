@@ -1,0 +1,128 @@
+OBSERVED PARAMETER ANALYSIS
+===========================
+
+--- SCN1 ---
+  Day 1 Missile    | N=80  | Mean_Obs=0.353 | P_Imp=0.00441 | P_Exp=0.05000 | Ratio=0.09
+  Day 1 Bomber     | N=80  | Mean_Obs=0.815 | P_Imp=0.01019 | P_Exp=0.02500 | Ratio=0.41
+  Day 1 Submarine  | N=5   | Mean_Obs=0.835 | P_Imp=0.16700 | P_Exp=0.04500 | Ratio=3.71
+  Day 2 Missile    | N=80  | Mean_Obs=0.811 | P_Imp=0.01014 | P_Exp=0.02500 | Ratio=0.41
+  Day 2 Bomber     | N=80  | Mean_Obs=0.826 | P_Imp=0.01033 | P_Exp=0.02500 | Ratio=0.41
+  Day 2 Submarine  | N=5   | Mean_Obs=0.838 | P_Imp=0.16760 | P_Exp=0.03000 | Ratio=5.59
+  Day 3 Missile    | N=80  | Mean_Obs=0.687 | P_Imp=0.00859 | P_Exp=0.04000 | Ratio=0.21
+  Day 3 Bomber     | N=80  | Mean_Obs=0.716 | P_Imp=0.00895 | P_Exp=0.04000 | Ratio=0.22
+  Day 3 Submarine  | N=5   | Mean_Obs=0.785 | P_Imp=0.15700 | P_Exp=0.03000 | Ratio=5.23
+  Day 4 Missile    | N=80  | Mean_Obs=0.400 | P_Imp=0.00500 | P_Exp=0.06000 | Ratio=0.08
+  Day 4 Bomber     | N=80  | Mean_Obs=0.324 | P_Imp=0.00405 | P_Exp=0.07000 | Ratio=0.06
+  Day 4 Submarine  | N=5   | Mean_Obs=0.707 | P_Imp=0.14140 | P_Exp=0.07000 | Ratio=2.02
+
+--- SCN1_mod ---
+  Day 1 Missile    | N=8   | Mean_Obs=0.360 | P_Imp=0.04500 | P_Exp=0.05000 | Ratio=0.90
+  Day 1 Bomber     | N=8   | Mean_Obs=0.193 | P_Imp=0.02412 | P_Exp=0.02500 | Ratio=0.96
+  Day 1 Submarine  | N=5   | Mean_Obs=0.201 | P_Imp=0.04020 | P_Exp=0.04500 | Ratio=0.89
+  Day 2 Missile    | N=8   | Mean_Obs=0.187 | P_Imp=0.02337 | P_Exp=0.02500 | Ratio=0.93
+  Day 2 Bomber     | N=8   | Mean_Obs=0.195 | P_Imp=0.02437 | P_Exp=0.02500 | Ratio=0.97
+  Day 2 Submarine  | N=5   | Mean_Obs=0.128 | P_Imp=0.02560 | P_Exp=0.03000 | Ratio=0.85
+  Day 3 Missile    | N=8   | Mean_Obs=0.249 | P_Imp=0.03112 | P_Exp=0.04000 | Ratio=0.78
+  Day 3 Bomber     | N=8   | Mean_Obs=0.233 | P_Imp=0.02913 | P_Exp=0.04000 | Ratio=0.73
+  Day 3 Submarine  | N=5   | Mean_Obs=0.122 | P_Imp=0.02440 | P_Exp=0.03000 | Ratio=0.81
+  Day 4 Missile    | N=8   | Mean_Obs=0.349 | P_Imp=0.04363 | P_Exp=0.06000 | Ratio=0.73
+  Day 4 Bomber     | N=8   | Mean_Obs=0.399 | P_Imp=0.04987 | P_Exp=0.07000 | Ratio=0.71
+  Day 4 Submarine  | N=5   | Mean_Obs=0.260 | P_Imp=0.05200 | P_Exp=0.07000 | Ratio=0.74
+
+--- SCN2 ---
+  Day 1 Missile    | N=90  | Mean_Obs=0.247 | P_Imp=0.00274 | P_Exp=0.05000 | Ratio=0.05
+  Day 1 Bomber     | N=90  | Mean_Obs=0.737 | P_Imp=0.00819 | P_Exp=0.02500 | Ratio=0.33
+  Day 1 Submarine  | N=5   | Mean_Obs=0.786 | P_Imp=0.15720 | P_Exp=0.04500 | Ratio=3.49
+  Day 2 Missile    | N=90  | Mean_Obs=0.801 | P_Imp=0.00890 | P_Exp=0.02500 | Ratio=0.36
+  Day 2 Bomber     | N=90  | Mean_Obs=0.804 | P_Imp=0.00893 | P_Exp=0.02500 | Ratio=0.36
+  Day 2 Submarine  | N=5   | Mean_Obs=0.798 | P_Imp=0.15960 | P_Exp=0.03000 | Ratio=5.32
+  Day 3 Missile    | N=90  | Mean_Obs=0.602 | P_Imp=0.00669 | P_Exp=0.04000 | Ratio=0.17
+  Day 3 Bomber     | N=90  | Mean_Obs=0.593 | P_Imp=0.00659 | P_Exp=0.04000 | Ratio=0.16
+  Day 3 Submarine  | N=5   | Mean_Obs=0.763 | P_Imp=0.15260 | P_Exp=0.03000 | Ratio=5.09
+  Day 4 Missile    | N=90  | Mean_Obs=0.312 | P_Imp=0.00347 | P_Exp=0.06000 | Ratio=0.06
+  Day 4 Bomber     | N=90  | Mean_Obs=0.223 | P_Imp=0.00248 | P_Exp=0.07000 | Ratio=0.04
+  Day 4 Submarine  | N=5   | Mean_Obs=0.722 | P_Imp=0.14440 | P_Exp=0.07000 | Ratio=2.06
+
+--- SCN3 ---
+  Day 1 Missile    | N=80  | Mean_Obs=0.360 | P_Imp=0.00450 | P_Exp=0.05000 | Ratio=0.09
+  Day 1 Bomber     | N=80  | Mean_Obs=0.838 | P_Imp=0.01048 | P_Exp=0.02500 | Ratio=0.42
+  Day 1 Submarine  | N=5   | Mean_Obs=0.846 | P_Imp=0.16920 | P_Exp=0.04500 | Ratio=3.76
+  Day 2 Missile    | N=80  | Mean_Obs=0.868 | P_Imp=0.01085 | P_Exp=0.02500 | Ratio=0.43
+  Day 2 Bomber     | N=80  | Mean_Obs=0.826 | P_Imp=0.01033 | P_Exp=0.02500 | Ratio=0.41
+  Day 2 Submarine  | N=5   | Mean_Obs=0.832 | P_Imp=0.16640 | P_Exp=0.03000 | Ratio=5.55
+  Day 3 Missile    | N=80  | Mean_Obs=0.711 | P_Imp=0.00889 | P_Exp=0.04000 | Ratio=0.22
+  Day 3 Bomber     | N=80  | Mean_Obs=0.666 | P_Imp=0.00833 | P_Exp=0.04000 | Ratio=0.21
+  Day 3 Submarine  | N=5   | Mean_Obs=0.765 | P_Imp=0.15300 | P_Exp=0.03000 | Ratio=5.10
+  Day 4 Missile    | N=80  | Mean_Obs=0.442 | P_Imp=0.00553 | P_Exp=0.06000 | Ratio=0.09
+  Day 4 Bomber     | N=80  | Mean_Obs=0.319 | P_Imp=0.00399 | P_Exp=0.07000 | Ratio=0.06
+  Day 4 Submarine  | N=5   | Mean_Obs=0.660 | P_Imp=0.13200 | P_Exp=0.07000 | Ratio=1.89
+
+--- SCN4 ---
+  Day 1 Missile    | N=90  | Mean_Obs=0.277 | P_Imp=0.00308 | P_Exp=0.05000 | Ratio=0.06
+  Day 1 Bomber     | N=90  | Mean_Obs=0.819 | P_Imp=0.00910 | P_Exp=0.02500 | Ratio=0.36
+  Day 1 Submarine  | N=5   | Mean_Obs=0.783 | P_Imp=0.15660 | P_Exp=0.04500 | Ratio=3.48
+  Day 2 Missile    | N=90  | Mean_Obs=0.809 | P_Imp=0.00899 | P_Exp=0.02500 | Ratio=0.36
+  Day 2 Bomber     | N=90  | Mean_Obs=0.804 | P_Imp=0.00893 | P_Exp=0.02500 | Ratio=0.36
+  Day 2 Submarine  | N=5   | Mean_Obs=0.783 | P_Imp=0.15660 | P_Exp=0.03000 | Ratio=5.22
+  Day 3 Missile    | N=90  | Mean_Obs=0.560 | P_Imp=0.00622 | P_Exp=0.04000 | Ratio=0.16
+  Day 3 Bomber     | N=90  | Mean_Obs=0.565 | P_Imp=0.00628 | P_Exp=0.04000 | Ratio=0.16
+  Day 3 Submarine  | N=5   | Mean_Obs=0.772 | P_Imp=0.15440 | P_Exp=0.03000 | Ratio=5.15
+  Day 4 Missile    | N=90  | Mean_Obs=0.283 | P_Imp=0.00314 | P_Exp=0.06000 | Ratio=0.05
+  Day 4 Bomber     | N=90  | Mean_Obs=0.233 | P_Imp=0.00259 | P_Exp=0.07000 | Ratio=0.04
+  Day 4 Submarine  | N=5   | Mean_Obs=0.679 | P_Imp=0.13580 | P_Exp=0.07000 | Ratio=1.94
+
+--- SCN5 ---
+  Day 1 Missile    | N=56  | Mean_Obs=0.639 | P_Imp=0.01141 | P_Exp=0.01495 | Ratio=0.76
+  Day 1 Bomber     | N=56  | Mean_Obs=0.639 | P_Imp=0.01141 | P_Exp=0.01495 | Ratio=0.76
+  Day 1 Submarine  | N=5   | Mean_Obs=0.965 | P_Imp=0.19300 | P_Exp=0.04420 | Ratio=4.37
+  Day 2 Missile    | N=56  | Mean_Obs=0.344 | P_Imp=0.00614 | P_Exp=0.00997 | Ratio=0.62
+  Day 2 Bomber     | N=56  | Mean_Obs=0.344 | P_Imp=0.00614 | P_Exp=0.00997 | Ratio=0.62
+  Day 2 Submarine  | N=5   | Mean_Obs=0.655 | P_Imp=0.13100 | P_Exp=0.02964 | Ratio=4.42
+  Day 3 Missile    | N=56  | Mean_Obs=0.474 | P_Imp=0.00846 | P_Exp=0.01594 | Ratio=0.53
+  Day 3 Bomber     | N=56  | Mean_Obs=0.474 | P_Imp=0.00846 | P_Exp=0.01594 | Ratio=0.53
+  Day 3 Submarine  | N=5   | Mean_Obs=0.542 | P_Imp=0.10840 | P_Exp=0.02964 | Ratio=3.66
+  Day 4 Missile    | N=56  | Mean_Obs=0.500 | P_Imp=0.00893 | P_Exp=0.02583 | Ratio=0.35
+  Day 4 Bomber     | N=56  | Mean_Obs=0.500 | P_Imp=0.00893 | P_Exp=0.02583 | Ratio=0.35
+  Day 4 Submarine  | N=5   | Mean_Obs=0.677 | P_Imp=0.13540 | P_Exp=0.06807 | Ratio=1.99
+
+--- SCN6 ---
+  Day 1 Missile    | N=56  | Mean_Obs=0.651 | P_Imp=0.01162 | P_Exp=0.01495 | Ratio=0.78
+  Day 1 Bomber     | N=56  | Mean_Obs=0.651 | P_Imp=0.01162 | P_Exp=0.01495 | Ratio=0.78
+  Day 1 Submarine  | N=5   | Mean_Obs=0.959 | P_Imp=0.19180 | P_Exp=0.04420 | Ratio=4.34
+  Day 2 Missile    | N=56  | Mean_Obs=0.359 | P_Imp=0.00641 | P_Exp=0.00997 | Ratio=0.64
+  Day 2 Bomber     | N=56  | Mean_Obs=0.359 | P_Imp=0.00641 | P_Exp=0.00997 | Ratio=0.64
+  Day 2 Submarine  | N=5   | Mean_Obs=0.679 | P_Imp=0.13580 | P_Exp=0.02964 | Ratio=4.58
+  Day 3 Missile    | N=56  | Mean_Obs=0.477 | P_Imp=0.00852 | P_Exp=0.01594 | Ratio=0.53
+  Day 3 Bomber     | N=56  | Mean_Obs=0.477 | P_Imp=0.00852 | P_Exp=0.01594 | Ratio=0.53
+  Day 3 Submarine  | N=5   | Mean_Obs=0.520 | P_Imp=0.10400 | P_Exp=0.02964 | Ratio=3.51
+  Day 4 Missile    | N=56  | Mean_Obs=0.554 | P_Imp=0.00989 | P_Exp=0.02583 | Ratio=0.38
+  Day 4 Bomber     | N=56  | Mean_Obs=0.554 | P_Imp=0.00989 | P_Exp=0.02583 | Ratio=0.38
+  Day 4 Submarine  | N=5   | Mean_Obs=0.723 | P_Imp=0.14460 | P_Exp=0.06807 | Ratio=2.12
+
+--- SCN7 ---
+  Day 1 Missile    | N=156 | Mean_Obs=0.627 | P_Imp=0.00402 | P_Exp=0.00499 | Ratio=0.80
+  Day 1 Bomber     | N=156 | Mean_Obs=0.627 | P_Imp=0.00402 | P_Exp=0.00499 | Ratio=0.80
+  Day 1 Submarine  | N=5   | Mean_Obs=0.977 | P_Imp=0.19540 | P_Exp=0.01491 | Ratio=13.11
+  Day 2 Missile    | N=156 | Mean_Obs=0.423 | P_Imp=0.00271 | P_Exp=0.00333 | Ratio=0.81
+  Day 2 Bomber     | N=156 | Mean_Obs=0.423 | P_Imp=0.00271 | P_Exp=0.00333 | Ratio=0.81
+  Day 2 Submarine  | N=5   | Mean_Obs=0.773 | P_Imp=0.15460 | P_Exp=0.00996 | Ratio=15.52
+  Day 3 Missile    | N=156 | Mean_Obs=0.568 | P_Imp=0.00364 | P_Exp=0.00533 | Ratio=0.68
+  Day 3 Bomber     | N=156 | Mean_Obs=0.568 | P_Imp=0.00364 | P_Exp=0.00533 | Ratio=0.68
+  Day 3 Submarine  | N=5   | Mean_Obs=0.667 | P_Imp=0.13340 | P_Exp=0.00996 | Ratio=13.39
+  Day 4 Missile    | N=156 | Mean_Obs=0.648 | P_Imp=0.00415 | P_Exp=0.00865 | Ratio=0.48
+  Day 4 Bomber     | N=156 | Mean_Obs=0.648 | P_Imp=0.00415 | P_Exp=0.00865 | Ratio=0.48
+  Day 4 Submarine  | N=5   | Mean_Obs=0.907 | P_Imp=0.18140 | P_Exp=0.02312 | Ratio=7.85
+
+--- SCN8 ---
+  Day 1 Missile    | N=156 | Mean_Obs=0.654 | P_Imp=0.00419 | P_Exp=0.00499 | Ratio=0.84
+  Day 1 Bomber     | N=156 | Mean_Obs=0.654 | P_Imp=0.00419 | P_Exp=0.00499 | Ratio=0.84
+  Day 1 Submarine  | N=5   | Mean_Obs=0.960 | P_Imp=0.19200 | P_Exp=0.01491 | Ratio=12.88
+  Day 2 Missile    | N=156 | Mean_Obs=0.417 | P_Imp=0.00267 | P_Exp=0.00333 | Ratio=0.80
+  Day 2 Bomber     | N=156 | Mean_Obs=0.417 | P_Imp=0.00267 | P_Exp=0.00333 | Ratio=0.80
+  Day 2 Submarine  | N=5   | Mean_Obs=0.728 | P_Imp=0.14560 | P_Exp=0.00996 | Ratio=14.62
+  Day 3 Missile    | N=156 | Mean_Obs=0.584 | P_Imp=0.00374 | P_Exp=0.00533 | Ratio=0.70
+  Day 3 Bomber     | N=156 | Mean_Obs=0.584 | P_Imp=0.00374 | P_Exp=0.00533 | Ratio=0.70
+  Day 3 Submarine  | N=5   | Mean_Obs=0.688 | P_Imp=0.13760 | P_Exp=0.00996 | Ratio=13.82
+  Day 4 Missile    | N=156 | Mean_Obs=0.752 | P_Imp=0.00482 | P_Exp=0.00865 | Ratio=0.56
+  Day 4 Bomber     | N=156 | Mean_Obs=0.752 | P_Imp=0.00482 | P_Exp=0.00865 | Ratio=0.56
+  Day 4 Submarine  | N=5   | Mean_Obs=0.901 | P_Imp=0.18020 | P_Exp=0.02312 | Ratio=7.80
